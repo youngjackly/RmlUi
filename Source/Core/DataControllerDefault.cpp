@@ -1,9 +1,11 @@
-#include "DataControllerDefault.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "DataController.h"
-#include "DataExpression.h"
-#include "DataModel.h"
-#include "EventSpecification.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :dataControllerDefault;
+import :dataModel;
+import :dataExpression;
+import :eventSpecification;
 
 namespace Rml {
 

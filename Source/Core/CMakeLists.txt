@@ -4,355 +4,359 @@
 add_library(rmlui_core
 	BaseXMLParser.cpp
 	Box.cpp
-	BoxShadowCache.h
 	BoxShadowCache.cpp
-	BoxShadowHash.h
 	CallbackTexture.cpp
 	Clock.cpp
-	Clock.h
 	CompiledFilterShader.cpp
 	ComputedValues.cpp
 	ComputeProperty.cpp
-	ComputeProperty.h
 	Context.cpp
 	ContextInstancer.cpp
 	ContextInstancerDefault.cpp
-	ContextInstancerDefault.h
-	ControlledLifetimeResource.h
 	ConvolutionFilter.cpp
 	Core.cpp
 	DataController.cpp
-	DataController.h
 	DataControllerDefault.cpp
-	DataControllerDefault.h
 	DataExpression.cpp
-	DataExpression.h
 	DataModel.cpp
-	DataModel.h
 	DataModelHandle.cpp
 	DataTypeRegister.cpp
 	DataVariable.cpp
 	DataView.cpp
-	DataView.h
 	DataViewDefault.cpp
-	DataViewDefault.h
 	Decorator.cpp
 	DecoratorGradient.cpp
-	DecoratorGradient.h
 	DecoratorNinePatch.cpp
-	DecoratorNinePatch.h
 	DecoratorShader.cpp
-	DecoratorShader.h
 	DecoratorText.cpp
-	DecoratorText.h
 	DecoratorTiled.cpp
-	DecoratorTiled.h
 	DecoratorTiledBox.cpp
-	DecoratorTiledBox.h
 	DecoratorTiledHorizontal.cpp
-	DecoratorTiledHorizontal.h
 	DecoratorTiledImage.cpp
-	DecoratorTiledImage.h
 	DecoratorTiledVertical.cpp
-	DecoratorTiledVertical.h
 	DecoratorUtilities.cpp
-	DecoratorUtilities.h
 	DocumentHeader.cpp
-	DocumentHeader.h
 	EffectSpecification.cpp
 	Element.cpp
 	ElementAnimation.cpp
-	ElementAnimation.h
 	ElementBackgroundBorder.cpp
-	ElementBackgroundBorder.h
 	ElementDefinition.cpp
-	ElementDefinition.h
 	ElementDocument.cpp
 	ElementEffects.cpp
-	ElementEffects.h
 	ElementHandle.cpp
-	ElementHandle.h
 	ElementInstancer.cpp
 	ElementMeta.cpp
-	ElementMeta.h
 	ElementScroll.cpp
 	ElementStyle.cpp
-	ElementStyle.h
 	ElementText.cpp
 	ElementUtilities.cpp
 	Event.cpp
 	EventDispatcher.cpp
-	EventDispatcher.h
 	EventInstancer.cpp
 	EventInstancerDefault.cpp
-	EventInstancerDefault.h
 	EventListenerInstancer.cpp
 	EventSpecification.cpp
-	EventSpecification.h
 	Factory.cpp
 	FileInterface.cpp
 	FileInterfaceDefault.cpp
-	FileInterfaceDefault.h
 	Filter.cpp
 	FilterBasic.cpp
-	FilterBasic.h
 	FilterBlur.cpp
-	FilterBlur.h
 	FilterDropShadow.cpp
-	FilterDropShadow.h
 	FontEffect.cpp
 	FontEffectBlur.cpp
-	FontEffectBlur.h
 	FontEffectGlow.cpp
-	FontEffectGlow.h
 	FontEffectInstancer.cpp
 	FontEffectOutline.cpp
-	FontEffectOutline.h
 	FontEffectShadow.cpp
-	FontEffectShadow.h
 	FontEngineInterface.cpp
 	Geometry.cpp
 	GeometryBackgroundBorder.cpp
-	GeometryBackgroundBorder.h
 	GeometryBoxShadow.cpp
-	GeometryBoxShadow.h
-	IdNameMap.h
 	Log.cpp
 	LogDefault.cpp
-	LogDefault.h
 	Math.cpp
 	Memory.cpp
-	Memory.h
 	MeshUtilities.cpp
 	ObserverPtr.cpp
 	Plugin.cpp
 	PluginRegistry.cpp
-	PluginRegistry.h
-	Pool.h
-	precompiled.h
 	Profiling.cpp
-	PropertiesIterator.h
 	PropertiesIteratorView.cpp
 	Property.cpp
 	PropertyDefinition.cpp
 	PropertyDictionary.cpp
 	PropertyParserAnimation.cpp
-	PropertyParserAnimation.h
 	PropertyParserBoxShadow.cpp
-	PropertyParserBoxShadow.h
 	PropertyParserColorStopList.cpp
-	PropertyParserColorStopList.h
 	PropertyParserColour.cpp
-	PropertyParserColour.h
 	PropertyParserDecorator.cpp
-	PropertyParserDecorator.h
 	PropertyParserFilter.cpp
-	PropertyParserFilter.h
 	PropertyParserFontEffect.cpp
-	PropertyParserFontEffect.h
 	PropertyParserKeyword.cpp
-	PropertyParserKeyword.h
 	PropertyParserNumber.cpp
-	PropertyParserNumber.h
 	PropertyParserRatio.cpp
-	PropertyParserRatio.h
 	PropertyParserString.cpp
-	PropertyParserString.h
 	PropertyParserTransform.cpp
-	PropertyParserTransform.h
-	PropertyShorthandDefinition.h
 	PropertySpecification.cpp
 	RenderInterface.cpp
 	RenderInterfaceCompatibility.cpp
 	RenderManager.cpp
 	RenderManagerAccess.cpp
-	RenderManagerAccess.h
 	ScriptInterface.cpp
 	ScrollController.cpp
-	ScrollController.h
 	Spritesheet.cpp
 	Stream.cpp
 	StreamFile.cpp
-	StreamFile.h
 	StreamMemory.cpp
 	StringUtilities.cpp
 	StyleSheet.cpp
 	StyleSheetContainer.cpp
 	StyleSheetFactory.cpp
-	StyleSheetFactory.h
 	StyleSheetNode.cpp
-	StyleSheetNode.h
 	StyleSheetParser.cpp
-	StyleSheetParser.h
 	StyleSheetSelector.cpp
-	StyleSheetSelector.h
 	StyleSheetSpecification.cpp
 	SystemInterface.cpp
 	Template.cpp
-	Template.h
 	TemplateCache.cpp
-	TemplateCache.h
 	Texture.cpp
 	TextureDatabase.cpp
-	TextureDatabase.h
 	TextureLayout.cpp
-	TextureLayout.h
 	TextureLayoutRectangle.cpp
-	TextureLayoutRectangle.h
 	TextureLayoutRow.cpp
-	TextureLayoutRow.h
 	TextureLayoutTexture.cpp
-	TextureLayoutTexture.h
 	Traits.cpp
 	Transform.cpp
 	TransformPrimitive.cpp
 	TransformState.cpp
-	TransformState.h
 	TransformUtilities.cpp
-	TransformUtilities.h
 	Tween.cpp
 	TypeConverter.cpp
 	URL.cpp
 	Variant.cpp
 	WidgetScroll.cpp
-	WidgetScroll.h
 	XMLNodeHandler.cpp
 	XMLNodeHandlerBody.cpp
-	XMLNodeHandlerBody.h
 	XMLNodeHandlerDefault.cpp
-	XMLNodeHandlerDefault.h
 	XMLNodeHandlerHead.cpp
-	XMLNodeHandlerHead.h
 	XMLNodeHandlerTemplate.cpp
-	XMLNodeHandlerTemplate.h
 	XMLParser.cpp
 	XMLParseTools.cpp
-	XMLParseTools.h
+
+)
+
+target_sources(rmlui_core PUBLIC FILE_SET CXX_MODULES BASE_DIRS ../.. FILES
+	../../Include/RmlUi/Core/Animation.ixx
+	../../Include/RmlUi/Config/Config.ixx
+	../../Include/RmlUi/Core/ComputedValues.ixx
+	../../Include/RmlUi/Core/CoreModule.ixx
+	../../Include/RmlUi/Core/Element.ixx
+	../../Include/RmlUi/Core/EventListener.ixx
+	../../Include/RmlUi/Core/Span.ixx
+	../../Include/RmlUi/Core/Types.ixx
+	../../Include/RmlUi/Core/BaseXMLParser.ixx
+	../../Include/RmlUi/Core/Box.ixx
+	../../Include/RmlUi/Core/CallbackTexture.ixx
+	../../Include/RmlUi/Core/Colour.ixx
+	../../Include/RmlUi/Core/CompiledFilterShader.ixx
+	../../Include/RmlUi/Core/Containers/itlib/flat_map.ixx
+	../../Include/RmlUi/Core/Containers/itlib/flat_set.ixx
+	../../Include/RmlUi/Core/Containers/robin_hood.ixx
+	../../Include/RmlUi/Core/Context.ixx
+	../../Include/RmlUi/Core/ContextInstancer.ixx
+	../../Include/RmlUi/Core/ConvolutionFilter.ixx
+	../../Include/RmlUi/Core/Core.ixx
+	../../Include/RmlUi/Core/DataModelHandle.ixx
+	../../Include/RmlUi/Core/DataStructHandle.ixx
+	../../Include/RmlUi/Core/DataTypeRegister.ixx
+	../../Include/RmlUi/Core/DataTypes.ixx
+	../../Include/RmlUi/Core/DataVariable.ixx
+	../../Include/RmlUi/Core/Debug.ixx
+	../../Include/RmlUi/Core/DecorationTypes.ixx
+	../../Include/RmlUi/Core/Decorator.ixx
+	../../Include/RmlUi/Core/Dictionary.ixx
+	../../Include/RmlUi/Core/EffectSpecification.ixx
+	../../Include/RmlUi/Core/ElementDocument.ixx
+	../../Include/RmlUi/Core/ElementInstancer.ixx
+	../../Include/RmlUi/Core/ElementScroll.ixx
+	../../Include/RmlUi/Core/Elements/ElementForm.ixx
+	../../Include/RmlUi/Core/Elements/ElementFormControl.ixx
+	../../Include/RmlUi/Core/Elements/ElementFormControlInput.ixx
+	../../Include/RmlUi/Core/Elements/ElementFormControlSelect.ixx
+	../../Include/RmlUi/Core/Elements/ElementFormControlTextArea.ixx
+	../../Include/RmlUi/Core/Elements/ElementProgress.ixx
+	../../Include/RmlUi/Core/Elements/ElementTabSet.ixx
+	../../Include/RmlUi/Core/ElementText.ixx
+	../../Include/RmlUi/Core/ElementUtilities.ixx
+	../../Include/RmlUi/Core/Event.ixx
+	../../Include/RmlUi/Core/EventInstancer.ixx
+	../../Include/RmlUi/Core/EventListenerInstancer.ixx
+	../../Include/RmlUi/Core/Factory.ixx
+	../../Include/RmlUi/Core/FileInterface.ixx
+	../../Include/RmlUi/Core/Filter.ixx
+	../../Include/RmlUi/Core/FontEffect.ixx
+	../../Include/RmlUi/Core/FontEffectInstancer.ixx
+	../../Include/RmlUi/Core/FontEngineInterface.ixx
+	../../Include/RmlUi/Core/FontGlyph.ixx
+	../../Include/RmlUi/Core/FontMetrics.ixx
+	../../Include/RmlUi/Core/Geometry.ixx
+	../../Include/RmlUi/Core/ID.ixx
+	../../Include/RmlUi/Core/Input.ixx
+	../../Include/RmlUi/Core/Log.ixx
+	../../Include/RmlUi/Core/Math.ixx
+	../../Include/RmlUi/Core/Matrix4.ixx
+	../../Include/RmlUi/Core/Mesh.ixx
+	../../Include/RmlUi/Core/MeshUtilities.ixx
+	../../Include/RmlUi/Core/NumericValue.ixx
+	../../Include/RmlUi/Core/ObserverPtr.ixx
+	../../Include/RmlUi/Core/Plugin.ixx
+	../../Include/RmlUi/Core/PropertiesIteratorView.ixx
+	../../Include/RmlUi/Core/Property.ixx
+	../../Include/RmlUi/Core/PropertyDefinition.ixx
+	../../Include/RmlUi/Core/PropertyDictionary.ixx
+	../../Include/RmlUi/Core/PropertyIdSet.ixx
+	../../Include/RmlUi/Core/PropertyParser.ixx
+	../../Include/RmlUi/Core/PropertySpecification.ixx
+	../../Include/RmlUi/Core/Rectangle.ixx
+	../../Include/RmlUi/Core/RenderBox.ixx
+	../../Include/RmlUi/Core/RenderInterface.ixx
+	../../Include/RmlUi/Core/RenderInterfaceCompatibility.ixx
+	../../Include/RmlUi/Core/RenderManager.ixx
+	../../Include/RmlUi/Core/ScriptInterface.ixx
+	../../Include/RmlUi/Core/ScrollTypes.ixx
+	../../Include/RmlUi/Core/Spritesheet.ixx
+	../../Include/RmlUi/Core/StableVector.ixx
+	../../Include/RmlUi/Core/Stream.ixx
+	../../Include/RmlUi/Core/StreamMemory.ixx
+	../../Include/RmlUi/Core/StringUtilities.ixx
+	../../Include/RmlUi/Core/StyleSheet.ixx
+	../../Include/RmlUi/Core/StyleSheetContainer.ixx
+	../../Include/RmlUi/Core/StyleSheetSpecification.ixx
+	../../Include/RmlUi/Core/StyleSheetTypes.ixx
+	../../Include/RmlUi/Core/StyleTypes.ixx
+	../../Include/RmlUi/Core/SystemInterface.ixx
+	../../Include/RmlUi/Core/TextInputContext.ixx
+	../../Include/RmlUi/Core/TextInputHandler.ixx
+	../../Include/RmlUi/Core/TextShapingContext.ixx
+	../../Include/RmlUi/Core/Texture.ixx
+	../../Include/RmlUi/Core/Traits.ixx
+	../../Include/RmlUi/Core/Transform.ixx
+	../../Include/RmlUi/Core/TransformPrimitive.ixx
+	../../Include/RmlUi/Core/Tween.ixx
+	../../Include/RmlUi/Core/TypeConverter.ixx
+	../../Include/RmlUi/Core/UniqueRenderResource.ixx
+	../../Include/RmlUi/Core/Unit.ixx
+	../../Include/RmlUi/Core/URL.ixx
+	../../Include/RmlUi/Core/Utilities.ixx
+	../../Include/RmlUi/Core/Variant.ixx
+	../../Include/RmlUi/Core/Vector2.ixx
+	../../Include/RmlUi/Core/Vector3.ixx
+	../../Include/RmlUi/Core/Vector4.ixx
+	../../Include/RmlUi/Core/Vertex.ixx
+	../../Include/RmlUi/Core/XMLNodeHandler.ixx
+	../../Include/RmlUi/Core/XMLParser.ixx
+	BoxShadowCache.ixx
+	Clock.ixx
+	ComputeProperty.ixx
+	ElementStyle.ixx
+	WidgetScroll.ixx
+	BoxShadowHash.ixx
+	ContextInstancerDefault.ixx
+	ControlledLifetimeResource.ixx
+	DataController.ixx
+	DataControllerDefault.ixx
+	DataExpression.ixx
+	DataModel.ixx
+	DataView.ixx
+	DataViewDefault.ixx
+	DecoratorGradient.ixx
+	DecoratorNinePatch.ixx
+	DecoratorShader.ixx
+	DecoratorText.ixx
+	DecoratorTiled.ixx
+	DecoratorTiledBox.ixx
+	DecoratorTiledHorizontal.ixx
+	DecoratorTiledImage.ixx
+	DecoratorTiledVertical.ixx
+	DecoratorUtilities.ixx
+	DocumentHeader.ixx
+	ElementAnimation.ixx
+	ElementBackgroundBorder.ixx
+	ElementDefinition.ixx
+	ElementEffects.ixx
+	ElementHandle.ixx
+	ElementMeta.ixx
+	EventDispatcher.ixx
+	EventInstancerDefault.ixx
+	EventSpecification.ixx
+	FileInterfaceDefault.ixx
+	FilterBasic.ixx
+	FilterBlur.ixx
+	FilterDropShadow.ixx
+	FontEffectBlur.ixx
+	FontEffectGlow.ixx
+	FontEffectOutline.ixx
+	FontEffectShadow.ixx
+	GeometryBackgroundBorder.ixx
+	GeometryBoxShadow.ixx
+	IdNameMap.ixx
+	LogDefault.ixx
+	Memory.ixx
+	PluginRegistry.ixx
+	Pool.ixx
+	PropertiesIterator.ixx
+	PropertyParserAnimation.ixx
+	PropertyParserBoxShadow.ixx
+	PropertyParserColorStopList.ixx
+	PropertyParserColour.ixx
+	PropertyParserDecorator.ixx
+	PropertyParserFilter.ixx
+	PropertyParserFontEffect.ixx
+	PropertyParserKeyword.ixx
+	PropertyParserNumber.ixx
+	PropertyParserRatio.ixx
+	PropertyParserString.ixx
+	PropertyParserTransform.ixx
+	PropertyShorthandDefinition.ixx
+	RenderManagerAccess.ixx
+	ScrollController.ixx
+	StreamFile.ixx
+	StyleSheetFactory.ixx
+	StyleSheetNode.ixx
+	StyleSheetParser.ixx
+	StyleSheetSelector.ixx
+	Template.ixx
+	TemplateCache.ixx
+	TextureDatabase.ixx
+	TextureLayout.ixx
+	TransformState.ixx
+	TextureLayoutRectangle.ixx
+	TextureLayoutRow.ixx
+	TextureLayoutTexture.ixx
+	TransformUtilities.ixx
+	XMLNodeHandlerBody.ixx
+	XMLNodeHandlerDefault.ixx
+	XMLNodeHandlerHead.ixx
+	XMLNodeHandlerTemplate.ixx
+	XMLParseTools.ixx
 )
 
 # Add public headers as files in the project (it's not necessary but convenient for IDE integration)
 # Setting them as PRIVATE so that it's addition doesn't propagate, it won't affect availability since
 # the entire include directory has already been declared as public
 target_sources(rmlui_core PRIVATE
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Config/Config.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/BaseXMLParser.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Box.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/CallbackTexture.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Colour.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Colour.inl"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/CompiledFilterShader.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/ComputedValues.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Containers/itlib/flat_map.hpp"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Containers/itlib/flat_set.hpp"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Containers/robin_hood.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Context.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/ContextInstancer.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/ConvolutionFilter.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Core.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/DataModelHandle.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/DataStructHandle.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/DataTypeRegister.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/DataTypes.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/DataVariable.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Debug.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/DecorationTypes.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Decorator.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Dictionary.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/EffectSpecification.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Element.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Element.inl"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/ElementDocument.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/ElementInstancer.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/ElementScroll.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Elements/ElementForm.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Elements/ElementFormControl.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Elements/ElementFormControlInput.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Elements/ElementFormControlSelect.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Elements/ElementFormControlTextArea.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Elements/ElementProgress.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Elements/ElementTabSet.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/ElementText.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/ElementUtilities.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Event.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/EventInstancer.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/EventListener.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/EventListenerInstancer.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Factory.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/FileInterface.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Filter.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/FontEffect.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/FontEffectInstancer.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/FontEngineInterface.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/FontGlyph.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/FontMetrics.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Geometry.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Header.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/ID.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Input.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Log.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Math.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Matrix4.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Matrix4.inl"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Mesh.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/MeshUtilities.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/NumericValue.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/ObserverPtr.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Platform.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Plugin.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Profiling.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/PropertiesIteratorView.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Property.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/PropertyDefinition.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/PropertyDictionary.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/PropertyIdSet.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/PropertyParser.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/PropertySpecification.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Rectangle.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/RenderBox.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/RenderInterface.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/RenderInterfaceCompatibility.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/RenderManager.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/ScriptInterface.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/ScrollTypes.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Span.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Spritesheet.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/StableVector.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Stream.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/StreamMemory.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/StringUtilities.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/StyleSheet.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/StyleSheetContainer.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/StyleSheetSpecification.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/StyleSheetTypes.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/StyleTypes.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/SystemInterface.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/TextInputContext.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/TextInputHandler.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/TextShapingContext.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Texture.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Traits.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Transform.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/TransformPrimitive.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Tween.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/TypeConverter.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/TypeConverter.inl"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Types.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/UniqueRenderResource.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Unit.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/URL.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Utilities.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Variant.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Variant.inl"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Vector2.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Vector2.inl"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Vector3.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Vector3.inl"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Vector4.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Vector4.inl"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/Vertex.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/XMLNodeHandler.h"
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Core/XMLParser.h"
+	../../Include/RmlUi/Core/Colour.inl
+	../../Include/RmlUi/Core/Element.inl
+	../../Include/RmlUi/Core/Header.h
+	../../Include/RmlUi/Core/Matrix4.inl
+	../../Include/RmlUi/Core/Platform.h
+	../../Include/RmlUi/Core/Profiling.h
+	../../Include/RmlUi/Core/TypeConverter.inl
+	../../Include/RmlUi/Core/Variant.inl
+	../../Include/RmlUi/Core/Vector2.inl
+	../../Include/RmlUi/Core/Vector3.inl
+	../../Include/RmlUi/Core/Vector4.inl
 )
 
 set_common_target_options(rmlui_core)
@@ -446,7 +450,7 @@ endif()
 # RMLUI_CMAKE_MINIMUM_VERSION_RAISE_NOTICE:
 # From CMake 3.16 we can skip the version check.
 if(RMLUI_PRECOMPILED_HEADERS AND CMAKE_VERSION VERSION_GREATER_EQUAL "3.16")
-	target_precompile_headers(rmlui_core PRIVATE "${PROJECT_SOURCE_DIR}/Source/Core/precompiled.h")
+#	target_precompile_headers(rmlui_core PRIVATE "${PROJECT_SOURCE_DIR}/Source/Core/precompiled.h")
 elseif(RMLUI_PRECOMPILED_HEADERS)
 	message(STATUS "Could not enable precompiled headers, requires CMake version 3.16 or greater.")
 endif()
@@ -472,5 +476,6 @@ install(TARGETS rmlui_core
 	RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
 	LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
 	ARCHIVE DESTINATION ${CMAKE_INSTALL_LIBDIR}
+	FILE_SET CXX_MODULES DESTINATION include
 )
 install_target_pdb(rmlui_core)

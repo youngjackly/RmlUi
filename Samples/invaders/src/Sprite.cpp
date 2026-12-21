@@ -1,9 +1,7 @@
-#include "Sprite.h"
-#include <RmlUi/Core/Core.h>
-#include <RmlUi/Core/Geometry.h>
-#include <RmlUi/Core/Math.h>
-#include <RmlUi/Core/MeshUtilities.h>
-#include <RmlUi/Core/RenderManager.h>
+module invaders;
+
+import :sprite;
+import std;
 
 Sprite::Sprite(const Rml::Vector2f& dimensions, const Rml::Vector2f& top_left_texcoord, const Rml::Vector2f& bottom_right_texcoord) :
 	dimensions(dimensions), top_left_texcoord(top_left_texcoord), bottom_right_texcoord(bottom_right_texcoord)

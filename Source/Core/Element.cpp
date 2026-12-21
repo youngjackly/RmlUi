@@ -1,42 +1,19 @@
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/Context.h"
-#include "../../Include/RmlUi/Core/Core.h"
-#include "../../Include/RmlUi/Core/Dictionary.h"
-#include "../../Include/RmlUi/Core/ElementDocument.h"
-#include "../../Include/RmlUi/Core/ElementInstancer.h"
-#include "../../Include/RmlUi/Core/ElementScroll.h"
-#include "../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../Include/RmlUi/Core/Factory.h"
-#include "../../Include/RmlUi/Core/Math.h"
+module;
 #include "../../Include/RmlUi/Core/Profiling.h"
-#include "../../Include/RmlUi/Core/PropertiesIteratorView.h"
-#include "../../Include/RmlUi/Core/PropertyDefinition.h"
-#include "../../Include/RmlUi/Core/PropertyIdSet.h"
-#include "../../Include/RmlUi/Core/StyleSheet.h"
-#include "../../Include/RmlUi/Core/StyleSheetSpecification.h"
-#include "../../Include/RmlUi/Core/TransformPrimitive.h"
-#include "Clock.h"
-#include "ComputeProperty.h"
-#include "DataModel.h"
-#include "ElementAnimation.h"
-#include "ElementBackgroundBorder.h"
-#include "ElementDefinition.h"
-#include "ElementEffects.h"
-#include "ElementMeta.h"
-#include "ElementStyle.h"
-#include "EventDispatcher.h"
-#include "EventSpecification.h"
-#include "Layout/LayoutEngine.h"
-#include "PluginRegistry.h"
-#include "Pool.h"
-#include "PropertiesIterator.h"
-#include "StyleSheetNode.h"
-#include "StyleSheetParser.h"
-#include "TransformState.h"
-#include "TransformUtilities.h"
-#include "XMLParseTools.h"
-#include <algorithm>
-#include <cmath>
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :elementAnimation;
+import :elementMeta;
+import :eventSpecification;
+import :styleSheetNode;
+import :transformState;
+import :clock;
+import :styleSheetParser;
+import :pluginRegistry;
+import :dataModel;
+import :transformUtilities;
+import :propertiesIterator;
 
 namespace Rml {
 

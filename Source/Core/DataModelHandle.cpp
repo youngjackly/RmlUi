@@ -1,5 +1,8 @@
-#include "../../Include/RmlUi/Core/DataModelHandle.h"
-#include "DataModel.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :dataModel;
 
 namespace Rml {
 

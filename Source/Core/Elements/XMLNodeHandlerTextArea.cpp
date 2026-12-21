@@ -1,9 +1,6 @@
-#include "XMLNodeHandlerTextArea.h"
-#include "../../../Include/RmlUi/Core/Core.h"
-#include "../../../Include/RmlUi/Core/Elements/ElementFormControlTextArea.h"
-#include "../../../Include/RmlUi/Core/Factory.h"
-#include "../../../Include/RmlUi/Core/SystemInterface.h"
-#include "../../../Include/RmlUi/Core/XMLParser.h"
+module rml.core;
+
+import :XMLNodeHandlerTextArea;
 
 namespace Rml {
 

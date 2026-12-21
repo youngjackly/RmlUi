@@ -1,11 +1,8 @@
-#include "PropertyParserFontEffect.h"
-#include "../../Include/RmlUi/Core/Factory.h"
-#include "../../Include/RmlUi/Core/FontEffect.h"
-#include "../../Include/RmlUi/Core/FontEffectInstancer.h"
+module;
 #include "../../Include/RmlUi/Core/Profiling.h"
-#include "../../Include/RmlUi/Core/PropertySpecification.h"
-#include "../../Include/RmlUi/Core/Utilities.h"
-#include <algorithm>
+module rml.core;
+
+import :propertyParserFontEffect;
 
 namespace Rml {
 

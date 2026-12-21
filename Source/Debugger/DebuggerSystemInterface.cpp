@@ -1,5 +1,7 @@
-#include "DebuggerSystemInterface.h"
-#include "ElementLog.h"
+module rml.debugger;
+
+import :debuggerSystemInterface;
+import :elementLog;
 
 namespace Rml {
 namespace Debugger {

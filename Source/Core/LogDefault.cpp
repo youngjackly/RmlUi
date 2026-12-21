@@ -1,11 +1,12 @@
-#include "LogDefault.h"
-#include "../../Include/RmlUi/Core/StringUtilities.h"
-
+module;
 #ifdef RMLUI_PLATFORM_WIN32_NATIVE
 	#include <windows.h>
 #else
 	#include <stdio.h>
 #endif
+module rml.core;
+
+import :logDefault;
 
 namespace Rml {
 

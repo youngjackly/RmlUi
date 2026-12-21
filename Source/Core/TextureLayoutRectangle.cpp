@@ -1,4 +1,6 @@
-#include "TextureLayoutRectangle.h"
+module rml.core;
+
+import :textureLayoutRectangle;
 
 namespace Rml {
 

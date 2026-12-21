@@ -1,7 +1,10 @@
-#include "../../../Source/Core/DataModel.cpp"
-#include <RmlUi/Core/DataModelHandle.h>
-#include <RmlUi/Core/Types.h>
+module;
 #include <doctest.h>
+
+module rml.core;
+
+import :dataModel;
+import test_common;
 
 using namespace Rml;
 

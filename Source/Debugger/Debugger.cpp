@@ -1,6 +1,7 @@
-#include "../../Include/RmlUi/Debugger/Debugger.h"
-#include "../../Include/RmlUi/Core/Core.h"
-#include "DebuggerPlugin.h"
+module rml.debugger;
+
+import rml.core;
+import :debuggerPlugin;
 
 namespace Rml {
 namespace Debugger {

@@ -1,5 +1,6 @@
-#include "PropertyParserNumber.h"
-#include <stdlib.h>
+module rml.core;
+
+import :propertyParserNumber;
 
 namespace Rml {
 

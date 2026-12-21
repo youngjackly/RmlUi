@@ -1,5 +1,6 @@
-#include "FileInterfaceDefault.h"
+module rml.core;
 
+import :fileInterfaceDefault;
 #ifndef RMLUI_NO_FILE_INTERFACE_DEFAULT
 
 namespace Rml {

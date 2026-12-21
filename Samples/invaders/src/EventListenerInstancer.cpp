@@ -1,5 +1,7 @@
-#include "EventListenerInstancer.h"
-#include "EventListener.h"
+module invaders;
+
+import :eventListenerInstancer;
+import :eventListener;
 
 EventListenerInstancer::EventListenerInstancer() {}
 

@@ -1,6 +1,8 @@
-#include "../../Include/RmlUi/Core/Stream.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
 #include <stdio.h>
-#include <string.h>
+module rml.core;
+
 
 namespace Rml {
 

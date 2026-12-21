@@ -1,10 +1,7 @@
-#include "DecoratorShader.h"
-#include "../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/Geometry.h"
-#include "../../Include/RmlUi/Core/MeshUtilities.h"
-#include "../../Include/RmlUi/Core/PropertyDefinition.h"
-#include "../../Include/RmlUi/Core/RenderManager.h"
+module rml.core;
+
+import :pool;
+import :decoratorShader;
 
 namespace Rml {
 

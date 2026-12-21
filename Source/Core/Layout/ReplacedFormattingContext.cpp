@@ -1,9 +1,11 @@
-#include "ReplacedFormattingContext.h"
-#include "../../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../../Include/RmlUi/Core/Element.h"
-#include "BlockFormattingContext.h"
-#include "ContainerBox.h"
-#include "LayoutDetails.h"
+module;
+#include "../../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :ReplacedFormattingContex;
+import :layoutDetails;
+import :blockFormattingContex;
+import :containerBox;
 
 namespace Rml {
 

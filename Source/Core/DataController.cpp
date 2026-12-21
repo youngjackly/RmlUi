@@ -1,6 +1,8 @@
-#include "DataController.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "EventSpecification.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :dataController;
 
 namespace Rml {
 

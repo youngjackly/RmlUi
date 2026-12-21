@@ -9,11 +9,11 @@
  *
  */
 
-#include "Inventory.h"
-#include <RmlUi/Core.h>
-#include <RmlUi/Debugger.h>
-#include <RmlUi_Backend.h>
-#include <Shell.h>
+import tutorial.drag;
+import rml.shell;
+import rml.core;
+import rml.debugger;
+import backend;
 
 #if defined RMLUI_PLATFORM_WIN32
 	#include <RmlUi_Include_Windows.h>

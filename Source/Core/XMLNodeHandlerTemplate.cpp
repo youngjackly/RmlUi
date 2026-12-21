@@ -1,11 +1,9 @@
-#include "XMLNodeHandlerTemplate.h"
-#include "../../Include/RmlUi/Core/Dictionary.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/Factory.h"
-#include "../../Include/RmlUi/Core/XMLParser.h"
-#include "Template.h"
-#include "TemplateCache.h"
-#include "XMLParseTools.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :XMLNodeHandlerTemplate;
+import :XMLParseTools;
 
 namespace Rml {
 

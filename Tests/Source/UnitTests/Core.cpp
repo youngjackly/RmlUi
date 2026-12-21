@@ -1,12 +1,7 @@
-﻿#include "../Common/TestsInterface.h"
-#include "../Common/TestsShell.h"
-#include <RmlUi/Core/Context.h>
-#include <RmlUi/Core/Core.h>
-#include <RmlUi/Core/Element.h>
-#include <RmlUi/Core/ElementDocument.h>
-#include <Shell.h>
-#include <algorithm>
-#include <doctest.h>
+﻿#include <doctest.h>
+
+import test_common;
+import std;
 
 using namespace Rml;
 

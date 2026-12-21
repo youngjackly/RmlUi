@@ -1,4 +1,6 @@
-#include "PropertyParserString.h"
+module rml.core;
+
+import :propertyParserString;
 
 namespace Rml {
 

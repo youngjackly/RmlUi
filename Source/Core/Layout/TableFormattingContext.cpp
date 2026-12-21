@@ -1,13 +1,10 @@
-#include "TableFormattingContext.h"
-#include "../../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../../Include/RmlUi/Core/Element.h"
-#include "../../../Include/RmlUi/Core/Types.h"
-#include "ContainerBox.h"
-#include "LayoutDetails.h"
-#include "LayoutEngine.h"
-#include "TableFormattingDetails.h"
-#include <algorithm>
-#include <numeric>
+module;
+#include "../../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :tableFormattingContex;
+import :containerBox;
+import :layoutDetails;
 
 namespace Rml {
 

@@ -1,9 +1,9 @@
-#include "FileBrowser.h"
-#include <RmlUi/Core.h>
-#include <RmlUi/Debugger.h>
-#include <PlatformExtensions.h>
-#include <RmlUi_Backend.h>
-#include <Shell.h>
+import rml.shell;
+import rml.core;
+import rml.debugger;
+import backend;
+import demo.tree_view;
+import std;
 
 #if defined RMLUI_PLATFORM_WIN32
 	#include <RmlUi_Include_Windows.h>

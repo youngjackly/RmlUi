@@ -1,8 +1,6 @@
-#include "TestsInterface.h"
-#include "TypesToString.h"
-#include <RmlUi/Core/Log.h>
-#include <RmlUi/Core/StringUtilities.h>
+module;
 #include <doctest.h>
+module test_common;
 
 TestsSystemInterface::~TestsSystemInterface()
 {

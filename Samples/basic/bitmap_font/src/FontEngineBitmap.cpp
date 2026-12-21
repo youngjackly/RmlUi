@@ -1,9 +1,4 @@
-#include "FontEngineBitmap.h"
-#include <RmlUi/Core/Core.h>
-#include <RmlUi/Core/FileInterface.h>
-#include <RmlUi/Core/MeshUtilities.h>
-#include <RmlUi/Core/StreamMemory.h>
-#include <cstdio>
+module demo.bitmap_font;
 
 namespace FontProviderBitmap {
 static Rml::Vector<Rml::UniquePtr<FontFaceBitmap>> fonts;

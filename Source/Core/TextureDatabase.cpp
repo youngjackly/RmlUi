@@ -1,6 +1,8 @@
-#include "TextureDatabase.h"
-#include "../../Include/RmlUi/Core/Log.h"
-#include "../../Include/RmlUi/Core/RenderInterface.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :textureDatabase;
 
 namespace Rml {
 

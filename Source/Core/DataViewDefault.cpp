@@ -1,14 +1,11 @@
-#include "DataViewDefault.h"
-#include "../../Include/RmlUi/Core/Core.h"
-#include "../../Include/RmlUi/Core/DataVariable.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/ElementText.h"
-#include "../../Include/RmlUi/Core/Factory.h"
-#include "../../Include/RmlUi/Core/SystemInterface.h"
-#include "../../Include/RmlUi/Core/Variant.h"
-#include "DataExpression.h"
-#include "DataModel.h"
-#include "XMLParseTools.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :dataViewDefault;
+import :dataExpression;
+import :dataModel;
+import :XMLParseTools;
 
 namespace Rml {
 

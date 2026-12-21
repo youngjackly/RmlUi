@@ -1,11 +1,11 @@
-#include "SystemInterface.h"
+module;
 #include <RmlUi/Core/Platform.h>
-#include <RmlUi/Core/StringUtilities.h>
-#include <Shell.h>
 #include <stdio.h>
 #ifdef RMLUI_PLATFORM_WIN32
 	#include <RmlUi_Include_Windows.h>
 #endif
+
+module demo.custom_log;
 
 SystemInterface::SystemInterface()
 {

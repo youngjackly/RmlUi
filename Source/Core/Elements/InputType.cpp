@@ -1,5 +1,6 @@
-#include "InputType.h"
-#include "../../../Include/RmlUi/Core/Elements/ElementFormControlInput.h"
+module rml.core;
+
+import :inputType;
 
 namespace Rml {
 

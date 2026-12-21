@@ -1,14 +1,7 @@
-#include "TestsShell.h"
-#include "TestsInterface.h"
-#include <RmlUi/Core/Context.h>
-#include <RmlUi/Core/Core.h>
-#include <RmlUi/Core/Element.h>
-#include <RmlUi/Core/EventListener.h>
-#include <RmlUi/Debugger.h>
-#include <RmlUi_Backend.h>
-#include <Shell.h>
-#include <cstdlib>
+module;
 #include <doctest.h>
+#include <RmlUi/Core/Header.h>
+module test_common;
 
 namespace {
 const Rml::Vector2i window_size(1500, 800);

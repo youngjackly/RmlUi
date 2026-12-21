@@ -1,25 +1,16 @@
-#include "../../Include/RmlUi/Core/Context.h"
-#include "../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../Include/RmlUi/Core/ContextInstancer.h"
-#include "../../Include/RmlUi/Core/Core.h"
-#include "../../Include/RmlUi/Core/DataModelHandle.h"
-#include "../../Include/RmlUi/Core/Debug.h"
-#include "../../Include/RmlUi/Core/ElementDocument.h"
-#include "../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../Include/RmlUi/Core/Factory.h"
+module;
 #include "../../Include/RmlUi/Core/Profiling.h"
-#include "../../Include/RmlUi/Core/RenderManager.h"
-#include "../../Include/RmlUi/Core/StreamMemory.h"
-#include "../../Include/RmlUi/Core/SystemInterface.h"
-#include "DataModel.h"
-#include "EventDispatcher.h"
-#include "PluginRegistry.h"
-#include "ScrollController.h"
-#include "StreamFile.h"
-#include <algorithm>
+#include "../../Include/RmlUi/Core/Header.h"
 #include <clocale>
-#include <iterator>
-#include <limits>
+module rml.core;
+
+import std.compat;
+import :pluginRegistry;
+import :types;
+import :scrollController;
+import :dataModel;
+import :streamFile;
+import :eventDispatcher;
 
 namespace Rml {
 

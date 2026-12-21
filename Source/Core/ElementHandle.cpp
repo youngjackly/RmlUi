@@ -1,13 +1,10 @@
-#include "ElementHandle.h"
-#include "../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../Include/RmlUi/Core/Context.h"
-#include "../../Include/RmlUi/Core/ElementDocument.h"
-#include "../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../Include/RmlUi/Core/Event.h"
-#include "../../Include/RmlUi/Core/Property.h"
-#include "../../Include/RmlUi/Core/PropertyDefinition.h"
-#include "../../Include/RmlUi/Core/PropertyDictionary.h"
-#include "../../Include/RmlUi/Core/PropertySpecification.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+#include <float.h>
+module rml.core;
+
+import :elementStyle;
+import :elementHandle;
 
 namespace Rml {
 

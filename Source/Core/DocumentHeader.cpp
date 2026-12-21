@@ -1,8 +1,6 @@
-#include "DocumentHeader.h"
-#include "../../Include/RmlUi/Core/Core.h"
-#include "../../Include/RmlUi/Core/StringUtilities.h"
-#include "../../Include/RmlUi/Core/SystemInterface.h"
-#include "XMLParseTools.h"
+module rml.core;
+
+import :documentHeader;
 
 namespace Rml {
 

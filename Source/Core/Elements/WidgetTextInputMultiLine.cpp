@@ -1,7 +1,6 @@
-#include "WidgetTextInputMultiLine.h"
-#include "../../../Include/RmlUi/Core/Dictionary.h"
-#include "../../../Include/RmlUi/Core/ElementText.h"
-#include <algorithm>
+module rml.core;
+
+import :widgetTextInputMultiline;
 
 namespace Rml {
 

@@ -1,10 +1,6 @@
-#include <RmlUi/Core/Core.h>
-#include <RmlUi/Core/Log.h>
-#include <RmlUi/Core/SystemInterface.h>
-#include <RmlUi/Core/Types.h>
-#include <RmlUi/Core/URL.h>
-#include <algorithm>
 #include <doctest.h>
+
+import test_common;
 
 using namespace Rml;
 

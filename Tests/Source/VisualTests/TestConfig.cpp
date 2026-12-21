@@ -1,9 +1,10 @@
-#include "TestConfig.h"
-#include <RmlUi/Core/StringUtilities.h>
-#include <RmlUi/Core/Types.h>
-#include <PlatformExtensions.h>
-#include <Shell.h>
-#include <cstdlib>
+module;
+#include <RmlUi/Core/Header.h>
+module visualTests;
+
+import test_common;
+import std;
+import :captureScreen;
 
 Rml::String GetCompareInputDirectory()
 {

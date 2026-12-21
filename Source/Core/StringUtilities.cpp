@@ -1,11 +1,10 @@
-#include "../../Include/RmlUi/Core/StringUtilities.h"
-#include "../../Include/RmlUi/Core/Log.h"
-#include <algorithm>
-#include <limits.h>
-#include <sstream>
+module;
+#include "../../Include/RmlUi/Core/Header.h"
 #include <stdarg.h>
-#include <stdio.h>
-#include <string.h>
+#include <limits.h>
+module rml.core;
+
+import :stringUtilities;
 
 namespace Rml {
 
@@ -615,15 +614,6 @@ StringIteratorU8& StringIteratorU8::operator--()
 	--p;
 	SeekBack();
 	return *this;
-}
-inline void StringIteratorU8::SeekBack()
-{
-	p = StringUtilities::SeekBackwardUTF8(p, view.begin());
-}
-
-inline void StringIteratorU8::SeekForward()
-{
-	p = StringUtilities::SeekForwardUTF8(p, view.end());
 }
 
 } // namespace Rml

@@ -1,6 +1,4 @@
-#include "../../Include/RmlUi/Core/Tween.h"
-#include "../../Include/RmlUi/Core/Math.h"
-#include <utility>
+module rml.core;
 
 namespace Rml {
 

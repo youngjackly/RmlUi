@@ -1,22 +1,17 @@
-#include "../../Include/RmlUi/Core/ElementDocument.h"
-#include "../../Include/RmlUi/Core/Context.h"
-#include "../../Include/RmlUi/Core/ElementText.h"
-#include "../../Include/RmlUi/Core/Factory.h"
+module;
 #include "../../Include/RmlUi/Core/Profiling.h"
-#include "../../Include/RmlUi/Core/StreamMemory.h"
-#include "../../Include/RmlUi/Core/StyleSheet.h"
-#include "../../Include/RmlUi/Core/StyleSheetContainer.h"
-#include "DocumentHeader.h"
-#include "ElementStyle.h"
-#include "EventDispatcher.h"
-#include "Layout/LayoutDetails.h"
-#include "Layout/LayoutEngine.h"
-#include "StreamFile.h"
-#include "StyleSheetFactory.h"
-#include "Template.h"
-#include "TemplateCache.h"
-#include "XMLParseTools.h"
+#include "../../Include/RmlUi/Core/Header.h"
 #include <limits.h>
+module rml.core;
+
+import :documentHeader;
+import :templateclass;
+import :templateCache;
+import :layoutDetails;
+import :elementStyle;
+import :streamFile;
+import :layoutEngine;
+import :styleSheetFactory;
 
 namespace Rml {
 

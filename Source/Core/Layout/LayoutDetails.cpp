@@ -1,14 +1,12 @@
-#include "LayoutDetails.h"
-#include "../../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../../Include/RmlUi/Core/Element.h"
-#include "../../../Include/RmlUi/Core/ElementScroll.h"
-#include "../../../Include/RmlUi/Core/ElementText.h"
-#include "../../../Include/RmlUi/Core/Math.h"
+module;
 #include "../../../Include/RmlUi/Core/Profiling.h"
-#include "ContainerBox.h"
-#include "FormattingContext.h"
-#include "LayoutEngine.h"
+#include "../../../Include/RmlUi/Core/Header.h"
 #include <float.h>
+module rml.core;
+
+import :layoutDetails;
+import :blockContainer;
+import :formattingContex;
 
 namespace Rml {
 

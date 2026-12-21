@@ -1,9 +1,6 @@
-#include "PropertyParserColour.h"
-#include "ControlledLifetimeResource.h"
-#include <algorithm>
-#include <cmath>
-#include <string.h>
-#include <utility>
+module rml.core;
+
+import :propertyParserColour;
 
 namespace Rml {
 

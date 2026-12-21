@@ -2,5 +2,5 @@
 #include <doctest.h>
 
 // Include common tests source
-#include "../Common/TestsInterface.cpp"
-#include "../Common/TestsShell.cpp"
+//#include "../Common/TestsInterface.cpp"
+//#include "../Common/TestsShell.cpp"

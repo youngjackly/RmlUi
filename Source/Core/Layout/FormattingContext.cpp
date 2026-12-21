@@ -1,12 +1,12 @@
-#include "FormattingContext.h"
-#include "../../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../../Include/RmlUi/Core/Element.h"
+module;
 #include "../../../Include/RmlUi/Core/Profiling.h"
-#include "BlockFormattingContext.h"
-#include "FlexFormattingContext.h"
-#include "LayoutBox.h"
-#include "ReplacedFormattingContext.h"
-#include "TableFormattingContext.h"
+module rml.core;
+
+import :formattingContex;
+import :blockFormattingContex;
+import :flexFormattingContex;
+import :tableFormattingContex;
+import :ReplacedFormattingContex;
 
 namespace Rml {
 

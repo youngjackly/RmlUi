@@ -1,10 +1,13 @@
-#include "ElementLog.h"
-#include "../../Include/RmlUi/Core/Context.h"
-#include "../../Include/RmlUi/Core/Factory.h"
-#include "BeaconSource.h"
-#include "CommonSource.h"
-#include "LogSource.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
 #include <limits.h>
+module rml.debugger;
+
+import rml.core;
+import :elementLog;
+import :logSource;
+import :commonSource;
+import :beaconSource;
 
 namespace Rml {
 namespace Debugger {

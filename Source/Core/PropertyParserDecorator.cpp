@@ -1,9 +1,8 @@
-#include "PropertyParserDecorator.h"
-#include "../../Include/RmlUi/Core/Decorator.h"
-#include "../../Include/RmlUi/Core/Factory.h"
+module;
 #include "../../Include/RmlUi/Core/Profiling.h"
-#include "../../Include/RmlUi/Core/PropertySpecification.h"
-#include "../../Include/RmlUi/Core/StyleSheetTypes.h"
+module rml.core;
+
+import :propertyParserDecorator;
 
 namespace Rml {
 

@@ -1,6 +1,7 @@
-#include "TextureLayoutTexture.h"
-#include "TextureDatabase.h"
-#include "TextureLayout.h"
+module rml.core;
+
+import :textureLayoutTexture;
+import :textureLayout;
 
 namespace Rml {
 

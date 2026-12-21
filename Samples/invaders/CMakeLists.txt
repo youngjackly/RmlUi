@@ -3,42 +3,44 @@ set(TARGET_NAME "${RMLUI_SAMPLE_PREFIX}${SAMPLE_NAME}")
 
 add_executable(${TARGET_NAME} WIN32
 	src/DecoratorDefender.cpp
-	src/DecoratorDefender.h
 	src/DecoratorStarfield.cpp
-	src/DecoratorStarfield.h
 	src/Defender.cpp
-	src/Defender.h
 	src/ElementGame.cpp
-	src/ElementGame.h
 	src/EventHandler.cpp
-	src/EventHandler.h
 	src/EventHandlerHighScore.cpp
-	src/EventHandlerHighScore.h
 	src/EventHandlerOptions.cpp
-	src/EventHandlerOptions.h
 	src/EventHandlerStartGame.cpp
-	src/EventHandlerStartGame.h
 	src/EventListener.cpp
-	src/EventListener.h
 	src/EventListenerInstancer.cpp
-	src/EventListenerInstancer.h
 	src/EventManager.cpp
-	src/EventManager.h
 	src/Game.cpp
-	src/Game.h
 	src/GameDetails.cpp
-	src/GameDetails.h
 	src/HighScores.cpp
-	src/HighScores.h
 	src/Invader.cpp
-	src/Invader.h
 	src/main.cpp
 	src/Mothership.cpp
-	src/Mothership.h
 	src/Shield.cpp
-	src/Shield.h
 	src/Sprite.cpp
-	src/Sprite.h
+)
+target_sources(${TARGET_NAME} PRIVATE FILE_SET CXX_MODULES FILES
+	src/DecoratorDefender.ixx
+	src/DecoratorStarfield.ixx
+	src/Defender.ixx
+	src/ElementGame.ixx
+	src/EventHandler.ixx
+	src/EventHandlerHighScore.ixx
+	src/EventHandlerOptions.ixx
+	src/EventHandlerStartGame.ixx
+	src/EventListener.ixx
+	src/EventListenerInstancer.ixx
+	src/EventManager.ixx
+	src/Game.ixx
+	src/GameDetails.ixx
+	src/HighScores.ixx
+	src/Invader.ixx
+	src/Mothership.ixx
+	src/Shield.ixx
+	src/Sprite.ixx
 )
 
 set_common_target_options(${TARGET_NAME})

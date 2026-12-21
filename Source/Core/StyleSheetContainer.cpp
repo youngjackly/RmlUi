@@ -1,12 +1,10 @@
-#include "../../Include/RmlUi/Core/StyleSheetContainer.h"
-#include "../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../Include/RmlUi/Core/Context.h"
+module;
 #include "../../Include/RmlUi/Core/Profiling.h"
-#include "../../Include/RmlUi/Core/PropertyDictionary.h"
-#include "../../Include/RmlUi/Core/StyleSheet.h"
-#include "../../Include/RmlUi/Core/Utilities.h"
-#include "ComputeProperty.h"
-#include "StyleSheetParser.h"
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :computeProperty;
+import :styleSheetParser;
 
 namespace Rml {
 

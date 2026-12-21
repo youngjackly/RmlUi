@@ -1,7 +1,6 @@
-#include "../../../Source/Core/DataExpression.cpp"
-#include <RmlUi/Core/DataModelHandle.h>
-#include <RmlUi/Core/Types.h>
 #include <doctest.h>
+
+import test_common;
 
 using namespace Rml;
 

@@ -1,7 +1,7 @@
-#include "FontFace.h"
-#include "../../../Include/RmlUi/Core/Log.h"
-#include "FontFaceHandleDefault.h"
-#include "FreeTypeInterface.h"
+module rml.core;
+
+import :fontFace;
+import :freeTypeInterface;
 
 namespace Rml {
 

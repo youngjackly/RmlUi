@@ -1,5 +1,4 @@
-#include "../../Include/RmlUi/Core/FontEngineInterface.h"
-#include "../../Include/RmlUi/Core/StringUtilities.h"
+module rml.core;
 
 namespace Rml {
 

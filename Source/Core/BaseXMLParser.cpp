@@ -1,8 +1,11 @@
-#include "../../Include/RmlUi/Core/BaseXMLParser.h"
+module;
 #include "../../Include/RmlUi/Core/Profiling.h"
-#include "../../Include/RmlUi/Core/Stream.h"
-#include "XMLParseTools.h"
+#include "../../Include/RmlUi/Core/Header.h"
 #include <string.h>
+
+module rml.core;
+
+import :XMLParseTools;
 
 namespace Rml {
 

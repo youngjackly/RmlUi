@@ -1,8 +1,7 @@
-#include "XMLNodeHandlerBody.h"
-#include "../../Include/RmlUi/Core/ElementDocument.h"
-#include "../../Include/RmlUi/Core/Factory.h"
-#include "../../Include/RmlUi/Core/XMLParser.h"
-#include "XMLParseTools.h"
+module rml.core;
+
+import :XMLNodeHandlerBody;
+import :XMLParseTools;
 
 namespace Rml {
 

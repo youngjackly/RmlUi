@@ -1,13 +1,12 @@
-#include "Game.h"
-#include "Defender.h"
-#include "EventManager.h"
-#include "GameDetails.h"
-#include "HighScores.h"
-#include "Invader.h"
-#include "Mothership.h"
-#include "Shield.h"
-#include <RmlUi/Core.h>
-#include <Shell.h>
+module invaders;
+
+import :highScores;
+import :defender;
+import :gameDetail;
+import :invader;
+import :shield;
+import :mothership;
+import :eventManager;
 
 const int WINDOW_WIDTH = 1024;
 const int WINDOW_HEIGHT = 768;

@@ -1,9 +1,11 @@
-#include "LayoutEngine.h"
-#include "../../../Include/RmlUi/Core/Element.h"
-#include "../../../Include/RmlUi/Core/Log.h"
+module;
 #include "../../../Include/RmlUi/Core/Profiling.h"
-#include "ContainerBox.h"
-#include "FormattingContext.h"
+#include "../../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :layoutEngine;
+import :blockContainer;
+import :formattingContex;
 
 namespace Rml {
 

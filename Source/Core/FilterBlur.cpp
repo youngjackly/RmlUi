@@ -1,9 +1,7 @@
-#include "FilterBlur.h"
-#include "../../Include/RmlUi/Core/CompiledFilterShader.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/PropertyDefinition.h"
-#include "../../Include/RmlUi/Core/PropertyDictionary.h"
-#include "../../Include/RmlUi/Core/RenderManager.h"
+module rml.core;
+
+import :numbericValue;
+import :filterBlur;
 
 namespace Rml {
 

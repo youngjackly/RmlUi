@@ -1,8 +1,10 @@
-#include "DataModel.h"
-#include "../../Include/RmlUi/Core/DataTypeRegister.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "DataController.h"
-#include "DataView.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :dataModel;
+import :dataView;
+import :dataController;
 
 namespace Rml {
 

@@ -1,6 +1,8 @@
-#include "DataView.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include <algorithm>
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :dataView;
 
 namespace Rml {
 

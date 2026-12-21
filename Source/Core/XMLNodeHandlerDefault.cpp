@@ -1,11 +1,9 @@
-#include "XMLNodeHandlerDefault.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../Include/RmlUi/Core/Factory.h"
-#include "../../Include/RmlUi/Core/Log.h"
+module;
 #include "../../Include/RmlUi/Core/Profiling.h"
-#include "../../Include/RmlUi/Core/XMLParser.h"
-#include "XMLParseTools.h"
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :XMLNodeHandlerDefault;
 
 namespace Rml {
 

@@ -1,7 +1,7 @@
-#include "PluginRegistry.h"
-#include "../../Include/RmlUi/Core/Plugin.h"
-#include "ControlledLifetimeResource.h"
-#include <algorithm>
+module rml.core;
+
+import :controlledLifetimeResource;
+import :pluginRegistry;
 
 namespace Rml {
 

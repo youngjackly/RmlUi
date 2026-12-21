@@ -1,16 +1,17 @@
-#include "DecoratorDefender.h"
-#include "DecoratorStarfield.h"
-#include "ElementGame.h"
-#include "EventHandlerHighScore.h"
-#include "EventHandlerOptions.h"
-#include "EventHandlerStartGame.h"
-#include "EventListenerInstancer.h"
-#include "EventManager.h"
-#include "HighScores.h"
-#include <RmlUi/Core.h>
-#include <RmlUi/Debugger.h>
-#include <RmlUi_Backend.h>
-#include <Shell.h>
+module invaders;
+
+import rml.shell;
+import backend;
+import rml.debugger;
+import :elementGame;
+import :starfield;
+import :highScores;
+import :eventManager;
+import :eventHandlerStartGame;
+import :eventHandlerOption;
+import :eventHandlerScore;
+import :eventListenerInstancer;
+import :decoratorDefender;
 
 Rml::Context* context = nullptr;
 
@@ -18,7 +19,7 @@ Rml::Context* context = nullptr;
 	#include <RmlUi_Include_Windows.h>
 int APIENTRY WinMain(HINSTANCE /*instance_handle*/, HINSTANCE /*previous_instance_handle*/, char* /*command_line*/, int /*command_show*/)
 #else
-int main(int /*argc*/, char** /*argv*/)
+extern "C++" int main(int /*argc*/, char** /*argv*/)
 #endif
 {
 	const int window_width = 1024;

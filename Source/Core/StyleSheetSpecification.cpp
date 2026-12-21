@@ -1,20 +1,20 @@
-#include "../../Include/RmlUi/Core/StyleSheetSpecification.h"
-#include "../../Include/RmlUi/Core/PropertyDefinition.h"
-#include "../../Include/RmlUi/Core/PropertyIdSet.h"
-#include "IdNameMap.h"
-#include "PropertyParserAnimation.h"
-#include "PropertyParserBoxShadow.h"
-#include "PropertyParserColorStopList.h"
-#include "PropertyParserColour.h"
-#include "PropertyParserDecorator.h"
-#include "PropertyParserFilter.h"
-#include "PropertyParserFontEffect.h"
-#include "PropertyParserKeyword.h"
-#include "PropertyParserNumber.h"
-#include "PropertyParserRatio.h"
-#include "PropertyParserString.h"
-#include "PropertyParserTransform.h"
-#include "PropertyShorthandDefinition.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :propertyShorthandDefinition;
+import :propertyParserNumber;
+import :propertyParserKeyword;
+import :propertyParserString;
+import :propertyParserAnimation;
+import :propertyParserColour;
+import :propertyParserColorStopList;
+import :propertyParserRatio;
+import :propertyParserBoxShadow;
+import :propertyParserFilter;
+import :propertyParserFontEffect;
+import :propertyParserTransform;
+import :propertyParserDecorator;
 
 namespace Rml {
 

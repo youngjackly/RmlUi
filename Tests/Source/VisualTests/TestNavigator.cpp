@@ -1,15 +1,8 @@
-#include "TestNavigator.h"
-#include "CaptureScreen.h"
-#include "TestConfig.h"
-#include "TestSuite.h"
-#include "TestViewer.h"
-#include <RmlUi/Core/Context.h>
-#include <RmlUi/Core/Element.h>
-#include <RmlUi/Core/ElementDocument.h>
-#include <RmlUi/Core/Math.h>
-#include <RmlUi/Core/SystemInterface.h>
-#include <Shell.h>
-#include <cstdio>
+module;
+#include <RmlUi/Core/Header.h>
+module visualTests;
+
+import :testNavigator;
 
 // When capturing frames it seems we need to wait at least an extra frame for the newly submitted
 // render to be read back out. If we don't wait, we end up saving a screenshot of the previous test.

@@ -1,6 +1,9 @@
-#include "EventSpecification.h"
-#include "../../Include/RmlUi/Core/ID.h"
-#include "ControlledLifetimeResource.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :eventSpecification;
+import :controlledLifetimeResource;
 
 namespace Rml {
 

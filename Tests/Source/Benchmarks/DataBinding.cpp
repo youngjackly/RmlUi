@@ -1,10 +1,7 @@
-#include "../Common/TestsShell.h"
-#include <RmlUi/Core/Context.h>
-#include <RmlUi/Core/DataModelHandle.h>
-#include <RmlUi/Core/Element.h>
-#include <RmlUi/Core/ElementDocument.h>
 #include <doctest.h>
 #include <nanobench.h>
+
+import test_common;
 
 using namespace Rml;
 using namespace ankerl;

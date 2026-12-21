@@ -1,5 +1,4 @@
-#include "../../Include/RmlUi/Core/Spritesheet.h"
-#include "../../Include/RmlUi/Core/Log.h"
+module rml.core;
 
 namespace Rml {
 

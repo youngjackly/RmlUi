@@ -1,14 +1,15 @@
-#include "FreeTypeInterface.h"
-#include "../../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../../Include/RmlUi/Core/FontMetrics.h"
-#include "../../../Include/RmlUi/Core/Log.h"
-#include <algorithm>
+module;
+#include "../../../Include/RmlUi/Core/Header.h"
 #include <ft2build.h>
 #include <limits.h>
 #include <string.h>
 #include FT_FREETYPE_H
 #include FT_MULTIPLE_MASTERS_H
 #include FT_TRUETYPE_TABLES_H
+module rml.core;
+
+import :freeTypeInterface;
+import :fontTypes;
 
 namespace Rml {
 

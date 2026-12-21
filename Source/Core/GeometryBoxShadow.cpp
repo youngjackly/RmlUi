@@ -1,14 +1,10 @@
-#include "GeometryBoxShadow.h"
-#include "../../Include/RmlUi/Core/Box.h"
-#include "../../Include/RmlUi/Core/CompiledFilterShader.h"
-#include "../../Include/RmlUi/Core/DecorationTypes.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/Geometry.h"
-#include "../../Include/RmlUi/Core/Math.h"
-#include "../../Include/RmlUi/Core/MeshUtilities.h"
+module;
 #include "../../Include/RmlUi/Core/Profiling.h"
-#include "../../Include/RmlUi/Core/RenderManager.h"
-#include "ElementStyle.h"
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :geometryBoxShadow;
+import :elementStyle;
 
 namespace Rml {
 

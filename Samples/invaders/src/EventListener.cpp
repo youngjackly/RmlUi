@@ -1,5 +1,7 @@
-#include "EventListener.h"
-#include "EventManager.h"
+module invaders;
+
+import :eventListener;
+import :eventManager;
 
 EventListener::EventListener(const Rml::String& value) : value(value) {}
 

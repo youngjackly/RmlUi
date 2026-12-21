@@ -1,5 +1,6 @@
-#include "ContextInstancerDefault.h"
-#include "../../Include/RmlUi/Core/Context.h"
+module rml.core;
+
+import :contexInstancerDefault;
 
 namespace Rml {
 

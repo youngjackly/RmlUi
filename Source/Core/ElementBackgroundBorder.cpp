@@ -1,14 +1,10 @@
-#include "ElementBackgroundBorder.h"
-#include "../../Include/RmlUi/Core/Box.h"
-#include "../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../Include/RmlUi/Core/Context.h"
-#include "../../Include/RmlUi/Core/DecorationTypes.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/MeshUtilities.h"
+module;
 #include "../../Include/RmlUi/Core/Profiling.h"
-#include "../../Include/RmlUi/Core/RenderManager.h"
-#include "BoxShadowCache.h"
-#include "GeometryBoxShadow.h"
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :elementBackgroundBorder;
+import :boxShadowCache;
 
 namespace Rml {
 

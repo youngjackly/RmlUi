@@ -1,5 +1,6 @@
-#include "DragListener.h"
-#include <RmlUi/Core/Element.h>
+module demo.drag;
+
+import std;
 
 static DragListener drag_listener;
 

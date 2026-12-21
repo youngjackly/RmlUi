@@ -1,20 +1,10 @@
-#include "../../Include/RmlUi/Core/ElementText.h"
-#include "../../Include/RmlUi/Core/Context.h"
-#include "../../Include/RmlUi/Core/Core.h"
-#include "../../Include/RmlUi/Core/ElementDocument.h"
-#include "../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../Include/RmlUi/Core/Event.h"
-#include "../../Include/RmlUi/Core/FontEngineInterface.h"
-#include "../../Include/RmlUi/Core/MeshUtilities.h"
+module;
 #include "../../Include/RmlUi/Core/Profiling.h"
-#include "../../Include/RmlUi/Core/Property.h"
-#include "../../Include/RmlUi/Core/RenderManager.h"
-#include "../../Include/RmlUi/Core/TextShapingContext.h"
-#include "ComputeProperty.h"
-#include "ElementDefinition.h"
-#include "ElementStyle.h"
-#include "TransformState.h"
-#include <limits>
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :transformState;
+import :computeProperty;
 
 namespace Rml {
 

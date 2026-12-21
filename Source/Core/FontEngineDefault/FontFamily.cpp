@@ -1,8 +1,9 @@
-#include "FontFamily.h"
-#include "../../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../../Include/RmlUi/Core/Math.h"
-#include "FontFace.h"
+module;
 #include <limits.h>
+module rml.core;
+
+import :fontFamily;
+import :fontFace;
 
 namespace Rml {
 

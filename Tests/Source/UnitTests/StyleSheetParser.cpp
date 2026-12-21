@@ -1,15 +1,9 @@
-#include "../Common/TestsShell.h"
-#include "../../../Source/Core/ElementDefinition.h"
-#include <RmlUi/Core/Context.h>
-#include <RmlUi/Core/Core.h>
-#include <RmlUi/Core/Element.h>
-#include <RmlUi/Core/Factory.h>
-#include <RmlUi/Core/ID.h>
-#include <RmlUi/Core/Spritesheet.h>
-#include <RmlUi/Core/StreamMemory.h>
-#include <RmlUi/Core/StyleSheet.h>
-#include <RmlUi/Core/StyleSheetContainer.h>
+module;
 #include <doctest.h>
+module rml.core;
+
+import :elementDefinition;
+import test_common;
 
 static const char spritesheet[] = R"(
 @spritesheet test_sheet {

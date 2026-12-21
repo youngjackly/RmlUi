@@ -1,5 +1,7 @@
-#include "../../Include/RmlUi/Core/CompiledFilterShader.h"
-#include "RenderManagerAccess.h"
+module rml.core;
+
+import :compiledFilterShader;
+import :renderManagerAccess;
 
 namespace Rml {
 

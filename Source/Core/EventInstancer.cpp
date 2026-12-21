@@ -1,4 +1,4 @@
-#include "../../Include/RmlUi/Core/EventInstancer.h"
+module rml.core;
 
 namespace Rml {
 

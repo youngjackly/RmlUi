@@ -1,5 +1,6 @@
-#include "FontEffectShadow.h"
-#include "../../Include/RmlUi/Core/PropertyDefinition.h"
+module rml.core;
+
+import :fontEffectShadow;
 
 namespace Rml {
 

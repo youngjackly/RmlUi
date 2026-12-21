@@ -1,4 +1,4 @@
-namespace Rml {
+export namespace Rml {
 
 template <typename Type>
 Vector2<Type>::Vector2() : x{}, y{}
@@ -39,21 +39,6 @@ inline Vector2<float> Vector2<float>::Normalise() const
 		return *this;
 
 	return *this / magnitude;
-}
-
-template <>
-inline Vector2<float> Vector2<float>::Round() const
-{
-	Vector2<float> result;
-	result.x = Math::Round(x);
-	result.y = Math::Round(y);
-	return result;
-}
-
-template <>
-inline Vector2<int> Vector2<int>::Round() const
-{
-	return *this;
 }
 
 template <typename Type>

@@ -1,17 +1,8 @@
-#include "../../Include/RmlUi/Core/TypeConverter.h"
-#include "../../Include/RmlUi/Core/Animation.h"
-#include "../../Include/RmlUi/Core/DecorationTypes.h"
-#include "../../Include/RmlUi/Core/Decorator.h"
-#include "../../Include/RmlUi/Core/Filter.h"
-#include "../../Include/RmlUi/Core/PropertyDictionary.h"
-#include "../../Include/RmlUi/Core/PropertySpecification.h"
-#include "../../Include/RmlUi/Core/StyleSheetSpecification.h"
-#include "../../Include/RmlUi/Core/StyleSheetTypes.h"
-#include "../../Include/RmlUi/Core/Transform.h"
-#include "../../Include/RmlUi/Core/TransformPrimitive.h"
-#include "PropertyParserColour.h"
-#include "PropertyParserDecorator.h"
-#include "TransformUtilities.h"
+module rml.core;
+
+import :transformUtilities;
+import :propertyParserColour;
+import :propertyParserDecorator;
 
 namespace Rml {
 

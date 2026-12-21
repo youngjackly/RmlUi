@@ -1,10 +1,7 @@
-#include "EventHandlerOptions.h"
-#include "EventManager.h"
-#include "GameDetails.h"
-#include <RmlUi/Core/ElementDocument.h>
-#include <RmlUi/Core/ElementUtilities.h>
-#include <RmlUi/Core/Elements/ElementFormControlInput.h>
-#include <RmlUi/Core/Event.h>
+module invaders;
+
+import :eventHandlerOption;
+import :gameDetail;
 
 EventHandlerOptions::EventHandlerOptions() {}
 

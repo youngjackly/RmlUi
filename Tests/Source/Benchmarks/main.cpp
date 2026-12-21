@@ -1,10 +1,11 @@
-#include "../Common/TestsShell.h"
 
 #define ANKERL_NANOBENCH_IMPLEMENT
 #include <nanobench.h>
 
 #define DOCTEST_CONFIG_IMPLEMENT
 #include <doctest.h>
+
+import test_common;
 
 int main(int argc, char** argv)
 {

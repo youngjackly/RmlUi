@@ -1,16 +1,12 @@
-#include "InlineContainer.h"
-#include "../../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../../Include/RmlUi/Core/Element.h"
-#include "../../../Include/RmlUi/Core/ElementScroll.h"
-#include "../../../Include/RmlUi/Core/ElementText.h"
-#include "../../../Include/RmlUi/Core/ElementUtilities.h"
+module;
 #include "../../../Include/RmlUi/Core/Profiling.h"
-#include "../../../Include/RmlUi/Core/Property.h"
-#include "BlockContainer.h"
-#include "FloatedBoxSpace.h"
-#include "InlineLevelBox.h"
-#include "LayoutDetails.h"
-#include "LineBox.h"
+#include "../../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :inlineContainer;
+import :lineBox;
+import :blockContainer;
+import :floatedBoxSpace;
 
 namespace Rml {
 

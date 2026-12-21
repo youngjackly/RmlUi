@@ -1,10 +1,8 @@
-﻿#include "DemoEventListener.h"
-#include "DemoWindow.h"
-#include <RmlUi/Core/ElementDocument.h>
-#include <RmlUi/Core/Factory.h>
-#include <RmlUi/Debugger.h>
-#include <RmlUi_Backend.h>
-#include <Shell.h>
+﻿import demo;
+import rml.core;
+import rml.shell;
+import rml.debugger;
+import backend;
 
 #if defined RMLUI_PLATFORM_WIN32
 	#include <RmlUi_Include_Windows.h>

@@ -1,11 +1,9 @@
-#include "EventDispatcher.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/Event.h"
-#include "../../Include/RmlUi/Core/EventListener.h"
-#include "../../Include/RmlUi/Core/Factory.h"
-#include "EventSpecification.h"
-#include <algorithm>
-#include <limits>
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :eventDispatcher;
+import :eventSpecification;
 
 namespace Rml {
 

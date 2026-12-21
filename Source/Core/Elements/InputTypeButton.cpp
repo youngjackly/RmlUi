@@ -1,7 +1,6 @@
-#include "InputTypeButton.h"
-#include "../../../Include/RmlUi/Core/Elements/ElementForm.h"
-#include "../../../Include/RmlUi/Core/Elements/ElementFormControlInput.h"
-#include "../../../Include/RmlUi/Core/Factory.h"
+module rml.core;
+
+import :inputTypeButton;
 
 namespace Rml {
 

@@ -1,14 +1,10 @@
-#include "../../Include/RmlUi/Core/PropertySpecification.h"
-#include "../../Include/RmlUi/Core/Debug.h"
-#include "../../Include/RmlUi/Core/Log.h"
+module;
 #include "../../Include/RmlUi/Core/Profiling.h"
-#include "../../Include/RmlUi/Core/PropertyDefinition.h"
-#include "../../Include/RmlUi/Core/PropertyDictionary.h"
-#include "IdNameMap.h"
-#include "PropertyShorthandDefinition.h"
-#include <algorithm>
-#include <limits.h>
-#include <stdint.h>
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :propertySpecification;
+import :propertyShorthandDefinition;
 
 namespace Rml {
 

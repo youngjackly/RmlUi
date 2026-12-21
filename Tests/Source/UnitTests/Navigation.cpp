@@ -1,9 +1,6 @@
-#include "../Common/TestsShell.h"
-#include <RmlUi/Core/Context.h>
-#include <RmlUi/Core/Element.h>
-#include <RmlUi/Core/ElementDocument.h>
-#include <RmlUi/Core/Input.h>
 #include <doctest.h>
+
+import test_common;
 
 using namespace Rml;
 

@@ -1,6 +1,4 @@
-#include "../../Include/RmlUi/Core/Property.h"
-#include "../../Include/RmlUi/Core/PropertyDefinition.h"
-
+module rml.core;
 namespace Rml {
 
 Property::Property() : unit(Unit::UNKNOWN), specificity(-1)

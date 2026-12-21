@@ -1,33 +1,7 @@
-#include "../../Include/RmlUi/Core/Core.h"
-#include "../../Include/RmlUi/Core/Context.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/ElementInstancer.h"
-#include "../../Include/RmlUi/Core/Factory.h"
-#include "../../Include/RmlUi/Core/FileInterface.h"
-#include "../../Include/RmlUi/Core/FontEngineInterface.h"
-#include "../../Include/RmlUi/Core/Plugin.h"
-#include "../../Include/RmlUi/Core/RenderInterface.h"
-#include "../../Include/RmlUi/Core/RenderManager.h"
-#include "../../Include/RmlUi/Core/StyleSheetSpecification.h"
-#include "../../Include/RmlUi/Core/SystemInterface.h"
-#include "../../Include/RmlUi/Core/TextInputHandler.h"
-#include "../../Include/RmlUi/Core/Types.h"
-#include "BoxShadowCache.h"
-#include "ComputeProperty.h"
-#include "ControlledLifetimeResource.h"
-#include "ElementMeta.h"
-#include "ElementStyle.h"
-#include "EventSpecification.h"
-#include "FileInterfaceDefault.h"
-#include "Layout/LayoutPools.h"
-#include "PluginRegistry.h"
-#include "RenderManagerAccess.h"
-#include "StyleSheetFactory.h"
-#include "StyleSheetParser.h"
-#include "TemplateCache.h"
-
+module;
+#include "../../Include/RmlUi/Core/Header.h"
 #ifdef RMLUI_FONT_ENGINE_FREETYPE
-	#include "FontEngineDefault/FontEngineInterfaceDefault.h"
+//	#include "FontEngineDefault/FontEngineInterfaceDefault.h"
 #endif
 
 #ifdef RMLUI_LOTTIE_PLUGIN
@@ -37,8 +11,22 @@
 #ifdef RMLUI_SVG_PLUGIN
 	#include "../SVG/SVGPlugin.h"
 #endif
+module rml.core;
 
-#include <algorithm>
+import std;
+import :layoutPools;
+import :templateCache;
+import :elementMeta;
+import :pluginRegistry;
+import :renderManagerAccess;
+import :boxShadowCache;
+import :styleSheetFactory;
+import :styleSheetParser;
+import :eventSpecification;
+import :fileInterfaceDefault;
+import :fontEngineInterfaceDefault;
+import :computeProperty;
+
 
 namespace Rml {
 

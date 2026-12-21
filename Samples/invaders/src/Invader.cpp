@@ -1,11 +1,10 @@
-#include "Invader.h"
-#include "Defender.h"
-#include "Game.h"
-#include "GameDetails.h"
-#include "Shield.h"
-#include "Sprite.h"
-#include <RmlUi/Core/Math.h>
-#include <Shell.h>
+module invaders;
+
+import :invader;
+import :sprite;
+import :gameDetail;
+import :shield;
+import :defender;
 
 const float BOMB_UPDATE_FREQ = 0.04f;
 const float BOMB_RAY_SPEED = 10;

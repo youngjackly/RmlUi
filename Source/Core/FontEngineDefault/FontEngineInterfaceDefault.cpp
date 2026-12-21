@@ -1,7 +1,7 @@
-#include "FontEngineInterfaceDefault.h"
-#include "../../../Include/RmlUi/Core/StringUtilities.h"
-#include "FontFaceHandleDefault.h"
-#include "FontProvider.h"
+module rml.core;
+
+import :fontEngineInterfaceDefault;
+import :fontProvider;
 
 namespace Rml {
 

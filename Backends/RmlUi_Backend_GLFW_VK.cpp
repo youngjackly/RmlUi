@@ -1,15 +1,10 @@
-#include "RmlUi_Backend.h"
-#include "RmlUi_Renderer_VK.h"
 // This space is intentional to prevent autoformat from reordering RmlUi_Renderer_VK behind RmlUi_Platform_GLFW
-#include "RmlUi_Platform_GLFW.h"
-#include <RmlUi/Config/Config.h>
-#include <RmlUi/Core/Context.h>
-#include <RmlUi/Core/Core.h>
-#include <RmlUi/Core/FileInterface.h>
-#include <RmlUi/Core/Log.h>
-#include <GLFW/glfw3.h>
+module;
 #include <stdint.h>
-#include <thread>
+#include <RmlUi/Core/Header.h>
+#include "RmlUi_Include_Vulkan.h"
+#include <GLFW/glfw3.h>
+module backend;
 
 static void SetupCallbacks(GLFWwindow* window);
 
@@ -70,7 +65,7 @@ bool Backend::Initialize(const char* window_name, int width, int height, bool al
 	const char** extensions = glfwGetRequiredInstanceExtensions(&count);
 	RMLUI_VK_ASSERTMSG(extensions != nullptr, "Failed to query GLFW Vulkan extensions");
 	if (!data->render_interface.Initialize(Rml::Vector<const char*>(extensions, extensions + count),
-			[](VkInstance instance, VkSurfaceKHR* out_surface) {
+			[](VkInstance instance, VkSurfaceKHR* out_surface)->bool {
 				return glfwCreateWindowSurface(instance, data->window, nullptr, out_surface) == VkResult::VK_SUCCESS;
 				;
 			}))

@@ -1,10 +1,10 @@
-#include "FloatedBoxSpace.h"
-#include "../../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../../Include/RmlUi/Core/Element.h"
-#include "../../../Include/RmlUi/Core/ElementScroll.h"
-#include "BlockContainer.h"
-#include "LayoutPools.h"
+module;
 #include <float.h>
+module rml.core;
+
+import :floatedBoxSpace;
+import :layoutPools;
+import :blockContainer;
 
 namespace Rml {
 

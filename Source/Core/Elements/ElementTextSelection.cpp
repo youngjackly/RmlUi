@@ -1,6 +1,9 @@
-#include "ElementTextSelection.h"
-#include "../../../Include/RmlUi/Core/PropertyIdSet.h"
-#include "WidgetTextInput.h"
+module;
+#include "../../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :elementTextSelection;
+import :widgetTextInput;
 
 namespace Rml {
 

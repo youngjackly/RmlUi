@@ -1,11 +1,11 @@
 set(TARGET_NAME "rmlui_benchmarks")
 
 add_executable(${TARGET_NAME}
+	BackgroundBorder.cpp
 	CustomProperties.cpp
-	DataExpression.cpp
+#	DataExpression.cpp #used code in cpp
 	Element.cpp
 	ElementText.cpp
-	BackgroundBorder.cpp
 	ElementDocument.cpp
 	Table.cpp
 	Selectors.cpp

@@ -1,5 +1,4 @@
-#include "../../Include/RmlUi/Core/Filter.h"
-#include "../../Include/RmlUi/Core/RenderManager.h"
+module rml.core;
 
 namespace Rml {
 

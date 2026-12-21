@@ -1,19 +1,7 @@
-#include "../Common/TestsInterface.h"
-#include "../Common/TestsShell.h"
-#include "RmlUi/Core/ComputedValues.h"
-#include "RmlUi/Core/DecorationTypes.h"
-#include "RmlUi/Core/PropertyDictionary.h"
-#include "RmlUi/Core/StyleSheetTypes.h"
-#include "RmlUi/Core/Transform.h"
-#include "RmlUi/Core/TransformPrimitive.h"
-#include <RmlUi/Core/Context.h>
-#include <RmlUi/Core/Core.h>
-#include <RmlUi/Core/DataModelHandle.h>
-#include <RmlUi/Core/Element.h>
-#include <RmlUi/Core/ElementDocument.h>
-#include <Shell.h>
-#include <algorithm>
 #include <doctest.h>
+
+import test_common;
+import std;
 
 using namespace Rml;
 

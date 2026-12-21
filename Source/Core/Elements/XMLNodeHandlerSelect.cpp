@@ -1,8 +1,8 @@
-#include "XMLNodeHandlerSelect.h"
-#include "../../../Include/RmlUi/Core/Elements/ElementFormControlSelect.h"
-#include "../../../Include/RmlUi/Core/Factory.h"
-#include "../../../Include/RmlUi/Core/Log.h"
-#include "../../../Include/RmlUi/Core/XMLParser.h"
+module;
+#include "../../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :XMLNodeHandlerSelect;
 
 namespace Rml {
 

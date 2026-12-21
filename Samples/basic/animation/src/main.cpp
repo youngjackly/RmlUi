@@ -1,9 +1,8 @@
-﻿#include <RmlUi/Core.h>
-#include <RmlUi/Core/TransformPrimitive.h>
-#include <RmlUi/Debugger.h>
-#include <RmlUi_Backend.h>
-#include <Shell.h>
-#include <sstream>
+﻿
+import rml.shell;
+import rml.core;
+import rml.debugger;
+import backend;
 
 class DemoWindow {
 public:

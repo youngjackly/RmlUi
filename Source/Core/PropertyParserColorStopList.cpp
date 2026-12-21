@@ -1,7 +1,8 @@
-#include "PropertyParserColorStopList.h"
-#include "../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../Include/RmlUi/Core/DecorationTypes.h"
-#include <string.h>
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :propertyParserColorStopList;
 
 namespace Rml {
 

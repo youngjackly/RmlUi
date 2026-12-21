@@ -1,5 +1,6 @@
-#include "FontEffectOutline.h"
-#include "../../Include/RmlUi/Core/PropertyDefinition.h"
+module rml.core;
+
+import :fontEffectOutline;
 
 namespace Rml {
 

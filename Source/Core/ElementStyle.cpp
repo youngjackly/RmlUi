@@ -1,27 +1,14 @@
-#include "ElementStyle.h"
-#include "../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../Include/RmlUi/Core/Context.h"
-#include "../../Include/RmlUi/Core/Core.h"
-#include "../../Include/RmlUi/Core/ElementDocument.h"
-#include "../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../Include/RmlUi/Core/FontEngineInterface.h"
-#include "../../Include/RmlUi/Core/Log.h"
-#include "../../Include/RmlUi/Core/Math.h"
+module;
 #include "../../Include/RmlUi/Core/Profiling.h"
-#include "../../Include/RmlUi/Core/Property.h"
-#include "../../Include/RmlUi/Core/PropertyDefinition.h"
-#include "../../Include/RmlUi/Core/PropertyDictionary.h"
-#include "../../Include/RmlUi/Core/PropertyIdSet.h"
-#include "../../Include/RmlUi/Core/StyleSheet.h"
-#include "../../Include/RmlUi/Core/StyleSheetSpecification.h"
-#include "../../Include/RmlUi/Core/TransformPrimitive.h"
-#include "ComputeProperty.h"
-#include "ControlledLifetimeResource.h"
-#include "ElementDefinition.h"
-#include "PropertiesIterator.h"
-#include "PropertyShorthandDefinition.h"
-#include <algorithm>
-#include <optional>
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :elementStyle;
+import :elementDefinition;
+import :computeProperty;
+import :propertiesIterator;
+import :controlledLifetimeResource;
+import :propertyShorthandDefinition;
 
 namespace Rml {
 

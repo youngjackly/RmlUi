@@ -1,13 +1,7 @@
-#include "XMLNodeHandlerHead.h"
-#include "../../Include/RmlUi/Core/Core.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/ElementDocument.h"
-#include "../../Include/RmlUi/Core/StringUtilities.h"
-#include "../../Include/RmlUi/Core/SystemInterface.h"
-#include "../../Include/RmlUi/Core/URL.h"
-#include "../../Include/RmlUi/Core/XMLParser.h"
-#include "DocumentHeader.h"
-#include "TemplateCache.h"
+module rml.core;
+
+import :documentHeader;
+import :XMLNodeHandlerHead;
 
 namespace Rml {
 

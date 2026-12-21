@@ -1,3 +1,5 @@
-#include "EventHandler.h"
+module invaders;
+
+import :eventHandler;
 
 EventHandler::~EventHandler() {}

@@ -1,16 +1,6 @@
-#include "../Common/TestsInterface.h"
-#include "../Common/TestsShell.h"
-#include <RmlUi/Core/CompiledFilterShader.h>
-#include <RmlUi/Core/Context.h>
-#include <RmlUi/Core/Element.h>
-#include <RmlUi/Core/ElementDocument.h>
-#include <RmlUi/Core/Factory.h>
-#include <RmlUi/Core/Filter.h>
-#include <RmlUi/Core/PropertyDefinition.h>
-#include <RmlUi/Core/PropertyDictionary.h>
-#include <RmlUi/Core/RenderManager.h>
-#include <algorithm>
 #include <doctest.h>
+
+import test_common;
 
 using namespace Rml;
 class FilterTest;

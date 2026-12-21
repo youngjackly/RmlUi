@@ -1,0 +1,22 @@
+export module rml.core:widgetTextInputSingleLine;
+
+import :widgetTextInput;
+
+namespace Rml {
+
+/**
+    A specialisation of the text input widget for single-line input fields.
+ */
+
+class WidgetTextInputSingleLine : public WidgetTextInput {
+public:
+	WidgetTextInputSingleLine(ElementFormControl* parent);
+
+protected:
+	/// Removes any invalid characters from the string.
+	void SanitizeValue(String& value) override;
+	/// Called when the user pressed enter.
+	void LineBreak() override;
+};
+
+} // namespace Rml

@@ -1,4 +1,6 @@
-#include "../../Include/RmlUi/Core/DataVariable.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
 
 namespace Rml {
 

@@ -1,5 +1,6 @@
-#include "../../../Include/RmlUi/Core/Elements/ElementFormControl.h"
-#include "../../../Include/RmlUi/Core/ComputedValues.h"
+module;
+#include "../../../Include/RmlUi/Core/Header.h"
+module rml.core;
 
 namespace Rml {
 

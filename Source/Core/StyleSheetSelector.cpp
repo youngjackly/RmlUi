@@ -1,7 +1,9 @@
-#include "StyleSheetSelector.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "StyleSheetNode.h"
-#include <tuple>
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :styleSheetSelector;
+import :styleSheetNode;
 
 namespace Rml {
 

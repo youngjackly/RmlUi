@@ -1,20 +1,16 @@
-#include "ElementInfo.h"
-#include "../../Include/RmlUi/Core/Context.h"
-#include "../../Include/RmlUi/Core/Core.h"
-#include "../../Include/RmlUi/Core/ElementText.h"
-#include "../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../Include/RmlUi/Core/Factory.h"
-#include "../../Include/RmlUi/Core/PropertiesIteratorView.h"
-#include "../../Include/RmlUi/Core/Property.h"
-#include "../../Include/RmlUi/Core/PropertyDefinition.h"
-#include "../../Include/RmlUi/Core/RenderManager.h"
-#include "../../Include/RmlUi/Core/StyleSheet.h"
-#include "../../Include/RmlUi/Core/StyleSheetSpecification.h"
-#include "../../Include/RmlUi/Core/SystemInterface.h"
-#include "CommonSource.h"
-#include "Geometry.h"
-#include "InfoSource.h"
-#include <algorithm>
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+#include <stdio.h>
+//#include "CommonSource.h"
+//#include "InfoSource.h"
+//#include <algorithm>
+module rml.debugger;
+
+import rml.core;
+import :elementInfo;
+import :geometry;
+import :infoSource;
+import :commonSource;
 
 namespace Rml {
 namespace Debugger {

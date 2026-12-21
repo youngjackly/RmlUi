@@ -1,7 +1,7 @@
-#include "InputTypeRange.h"
-#include "../../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../../Include/RmlUi/Core/Elements/ElementFormControlInput.h"
-#include "WidgetSlider.h"
+module rml.core;
+
+import :inputTypeRange;
+import :widgetSlider;
 
 namespace Rml {
 

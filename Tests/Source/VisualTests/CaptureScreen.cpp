@@ -1,14 +1,12 @@
-#include "CaptureScreen.h"
-#include "TestConfig.h"
-#include <RmlUi/Core/Log.h>
-#include <RmlUi/Core/MeshUtilities.h>
-#include <RmlUi/Core/StringUtilities.h>
-#include <RendererExtensions.h>
-#include <Shell.h>
-#include <cmath>
-
+module;
+#include <RmlUi/Core/Header.h>
 #define LODEPNG_NO_COMPILE_CPP
 #include <lodepng.h>
+module visualTests;
+
+import test_common;
+
+import :captureScreen;
 
 bool CaptureScreenshot(const Rml::String& filename, int clip_width)
 {
@@ -210,4 +208,6 @@ void ReleaseTextureGeometry(Rml::RenderInterface* render_interface, TextureGeome
 	#pragma warning(disable : 4267)
 #endif
 
+extern "C++" {
 #include <lodepng.cpp>
+}

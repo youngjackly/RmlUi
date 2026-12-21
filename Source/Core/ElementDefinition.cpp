@@ -1,6 +1,7 @@
-#include "ElementDefinition.h"
-#include "../../Include/RmlUi/Core/PropertyIdSet.h"
-#include "StyleSheetNode.h"
+module rml.core;
+
+import :elementDefinition;
+import :styleSheetNode;
 
 namespace Rml {
 
