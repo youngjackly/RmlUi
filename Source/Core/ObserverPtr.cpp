@@ -1,5 +1,8 @@
-#include "../../Include/RmlUi/Core/ObserverPtr.h"
-#include "Pool.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :pool;
 
 namespace Rml {
 

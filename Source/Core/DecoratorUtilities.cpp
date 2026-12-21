@@ -1,5 +1,6 @@
-#include "DecoratorUtilities.h"
-#include "../../Include/RmlUi/Core/Property.h"
+module rml.core;
+
+import :decoratorUtilities;
 
 namespace Rml {
 

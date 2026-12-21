@@ -1,14 +1,10 @@
-#include "WidgetScroll.h"
-#include "../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../Include/RmlUi/Core/Context.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../Include/RmlUi/Core/Event.h"
-#include "../../Include/RmlUi/Core/Factory.h"
-#include "../../Include/RmlUi/Core/Property.h"
-#include "Clock.h"
-#include "Layout/LayoutDetails.h"
-#include <algorithm>
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :widgetscroll;
+import :clock;
+import :layoutDetails;
 
 namespace Rml {
 

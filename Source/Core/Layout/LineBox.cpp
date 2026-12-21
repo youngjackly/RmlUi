@@ -1,11 +1,12 @@
-#include "LineBox.h"
-#include "../../../Include/RmlUi/Core/Element.h"
-#include "../../../Include/RmlUi/Core/StyleTypes.h"
-#include "InlineBox.h"
-#include "InlineLevelBox.h"
-#include "LayoutPools.h"
+module;
+#include "../../../Include/RmlUi/Core/Header.h"
 #include <float.h>
-#include <numeric>
+module rml.core;
+
+import :inlineBox;
+import :lineBox;
+import :inlineLevelBox;
+import :layoutPools;
 
 namespace Rml {
 

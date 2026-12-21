@@ -1,10 +1,12 @@
-#include "StyleSheetFactory.h"
-#include "../../Include/RmlUi/Core/Log.h"
-#include "../../Include/RmlUi/Core/StyleSheetContainer.h"
-#include "StreamFile.h"
-#include "StyleSheetNode.h"
-#include "StyleSheetParser.h"
-#include "StyleSheetSelector.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :styleSheetFactory;
+import :styleSheetSelector;
+import :styleSheetParser;
+import :styleSheetNode;
+import :streamFile;
 
 namespace Rml {
 

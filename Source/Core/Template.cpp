@@ -1,9 +1,10 @@
-#include "Template.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../Include/RmlUi/Core/XMLParser.h"
-#include "XMLParseTools.h"
-#include <string.h>
+module;
+#include <stdio.h>
+module rml.core;
+
+import :templateclass;
+
+import :XMLParseTools;
 
 namespace Rml {
 

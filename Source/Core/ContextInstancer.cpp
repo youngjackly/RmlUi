@@ -1,4 +1,5 @@
-#include "../../Include/RmlUi/Core/ContextInstancer.h"
+module rml.core;
+import :contexInstancer;
 
 namespace Rml {
 

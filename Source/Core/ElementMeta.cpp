@@ -1,4 +1,8 @@
-#include "ElementMeta.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :elementMeta;
 
 namespace Rml {
 

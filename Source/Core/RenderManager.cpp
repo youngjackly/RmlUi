@@ -1,10 +1,9 @@
-#include "../../Include/RmlUi/Core/RenderManager.h"
-#include "../../Include/RmlUi/Core/Core.h"
-#include "../../Include/RmlUi/Core/Geometry.h"
+module;
 #include "../../Include/RmlUi/Core/Profiling.h"
-#include "../../Include/RmlUi/Core/RenderInterface.h"
-#include "../../Include/RmlUi/Core/SystemInterface.h"
-#include "TextureDatabase.h"
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :textureDatabase;
 
 namespace Rml {
 

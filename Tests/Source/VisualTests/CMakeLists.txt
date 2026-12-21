@@ -1,18 +1,21 @@
 set(TARGET_NAME "rmlui_visual_tests")
 
 add_executable(${TARGET_NAME} WIN32
-	XmlNodeHandlers.h
 	XmlNodeHandlers.cpp
-	TestViewer.h
 	TestViewer.cpp
-	TestSuite.h
-	TestConfig.h
 	TestConfig.cpp
-	TestNavigator.h
 	main.cpp
-	CaptureScreen.h
 	TestNavigator.cpp
 	CaptureScreen.cpp
+)
+
+target_sources(${TARGET_NAME} PRIVATE FILE_SET CXX_MODULES FILES
+	CaptureScreen.ixx
+	TestViewer.ixx
+	TestSuite.ixx
+	TestConfig.ixx
+	TestNavigator.ixx
+	XmlNodeHandlers.ixx
 )
 
 set_common_target_options(${TARGET_NAME})

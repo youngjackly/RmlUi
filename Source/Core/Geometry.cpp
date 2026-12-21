@@ -1,5 +1,8 @@
-#include "../../Include/RmlUi/Core/Geometry.h"
-#include "RenderManagerAccess.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :renderManagerAccess;
 
 namespace Rml {
 

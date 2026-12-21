@@ -1,13 +1,10 @@
-#include "ElementEffects.h"
-#include "../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../Include/RmlUi/Core/Decorator.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/ElementDocument.h"
-#include "../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../Include/RmlUi/Core/Filter.h"
+module;
 #include "../../Include/RmlUi/Core/Profiling.h"
-#include "../../Include/RmlUi/Core/StyleSheet.h"
-#include "ElementStyle.h"
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :elementEffects;
+import :elementStyle;
 
 namespace Rml {
 

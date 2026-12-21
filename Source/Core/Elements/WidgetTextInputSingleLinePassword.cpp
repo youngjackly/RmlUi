@@ -1,5 +1,6 @@
-#include "WidgetTextInputSingleLinePassword.h"
-#include "../../../Include/RmlUi/Core/ElementText.h"
+module rml.core;
+
+import :widgetTextInputSingleLinePassword;
 
 namespace Rml {
 

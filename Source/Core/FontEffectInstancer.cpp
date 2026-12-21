@@ -1,5 +1,4 @@
-#include "../../Include/RmlUi/Core/FontEffectInstancer.h"
-#include "../../Include/RmlUi/Core/PropertyDefinition.h"
+module rml.core;
 
 namespace Rml {
 

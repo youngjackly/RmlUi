@@ -1,6 +1,6 @@
-#include "../../Include/RmlUi/Core/TransformPrimitive.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/TypeConverter.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
 
 namespace Rml {
 namespace Transforms {

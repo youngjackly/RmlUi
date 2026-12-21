@@ -1,7 +1,7 @@
-﻿#include <RmlUi/Core.h>
-#include <RmlUi/Debugger.h>
-#include <RmlUi_Backend.h>
-#include <Shell.h>
+﻿import rml.core;
+import rml.shell;
+import backend;
+import rml.debugger;
 
 #if defined RMLUI_PLATFORM_WIN32
 	#include <RmlUi_Include_Windows.h>

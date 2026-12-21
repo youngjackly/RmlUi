@@ -7,16 +7,18 @@ add_library(rmlui_shell STATIC
 	src/RendererExtensions.cpp
 	src/Shell.cpp
 	src/ShellFileInterface.cpp
+)
 
-	include/PlatformExtensions.h
-	include/RendererExtensions.h
-	include/Shell.h
-	include/ShellFileInterface.h
+target_sources(rmlui_shell PUBLIC FILE_SET CXX_MODULES FILES
+	include/PlatformExtensions.ixx
+	include/RendererExtensions.ixx
+	include/Shell.ixx
+	include/ShellFileInterface.ixx
 )
 
 set_common_target_options(rmlui_shell)
 
-target_link_libraries(rmlui_shell PRIVATE rmlui_backend_${RMLUI_BACKEND})
+target_link_libraries(rmlui_shell PUBLIC rmlui_backend_${RMLUI_BACKEND})
 
 target_include_directories(rmlui_shell PUBLIC "include" "${PROJECT_SOURCE_DIR}/Backends")
 

@@ -1,9 +1,6 @@
-#include "../../Include/RmlUi/Core/SystemInterface.h"
-#include "../../Include/RmlUi/Core/Log.h"
-#include "../../Include/RmlUi/Core/StringUtilities.h"
-#include "../../Include/RmlUi/Core/URL.h"
-#include "LogDefault.h"
-#include <chrono>
+module rml.core;
+
+import :logDefault;
 
 namespace Rml {
 

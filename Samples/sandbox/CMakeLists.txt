@@ -4,12 +4,15 @@ set(TARGET_NAME "${RMLUI_SAMPLE_PREFIX}${SAMPLE_NAME}")
 add_executable(${TARGET_NAME} WIN32
 	src/main.cpp
 	src/SandboxStorage.cpp
-	src/SandboxStorage.h
-	src/SandboxSystemInterface.h
 	src/SandboxWindow.cpp
-	src/SandboxWindow.h
 	src/XmlNodeHandlerSandboxMeta.cpp
-	src/XmlNodeHandlerSandboxMeta.h
+)
+
+target_sources(${TARGET_NAME} PRIVATE FILE_SET CXX_MODULES FILES
+	src/SandboxStorage.ixx
+	src/SandboxSystemInterface.ixx
+	src/SandboxWindow.ixx
+	src/XmlNodeHandlerSandboxMeta.ixx
 )
 
 set_common_target_options(${TARGET_NAME})

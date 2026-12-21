@@ -1,8 +1,6 @@
-#include "PropertyParserTransform.h"
-#include "../../Include/RmlUi/Core/NumericValue.h"
-#include "../../Include/RmlUi/Core/Transform.h"
-#include "../../Include/RmlUi/Core/TransformPrimitive.h"
-#include <string.h>
+module rml.core;
+
+import :propertyParserTransform;
 
 namespace Rml {
 

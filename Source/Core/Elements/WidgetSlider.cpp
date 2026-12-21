@@ -1,12 +1,9 @@
-#include "WidgetSlider.h"
-#include "../../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../../Include/RmlUi/Core/Context.h"
-#include "../../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../../Include/RmlUi/Core/Elements/ElementFormControl.h"
-#include "../../../Include/RmlUi/Core/Factory.h"
-#include "../../../Include/RmlUi/Core/Input.h"
+module;
 #include "../../../Include/RmlUi/Core/Profiling.h"
-#include "../Clock.h"
+module rml.core;
+
+import :widgetSlider;
+import :clock;
 
 namespace Rml {
 

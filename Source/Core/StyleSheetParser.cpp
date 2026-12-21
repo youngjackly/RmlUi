@@ -1,22 +1,13 @@
-#include "StyleSheetParser.h"
-#include "../../Include/RmlUi/Core/Core.h"
-#include "../../Include/RmlUi/Core/Decorator.h"
-#include "../../Include/RmlUi/Core/Factory.h"
-#include "../../Include/RmlUi/Core/Log.h"
+module;
 #include "../../Include/RmlUi/Core/Profiling.h"
-#include "../../Include/RmlUi/Core/PropertyDefinition.h"
-#include "../../Include/RmlUi/Core/PropertySpecification.h"
-#include "../../Include/RmlUi/Core/StreamMemory.h"
-#include "../../Include/RmlUi/Core/StyleSheet.h"
-#include "../../Include/RmlUi/Core/StyleSheetContainer.h"
-#include "../../Include/RmlUi/Core/StyleSheetSpecification.h"
-#include "../../Include/RmlUi/Core/SystemInterface.h"
-#include "ComputeProperty.h"
-#include "ControlledLifetimeResource.h"
-#include "StyleSheetFactory.h"
-#include "StyleSheetNode.h"
-#include <algorithm>
-#include <string.h>
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :styleSheetParser;
+import :styleSheetFactory;
+import :styleSheetSelector;
+import :styleSheetNode;
+import :controlledLifetimeResource;
 
 namespace Rml {
 

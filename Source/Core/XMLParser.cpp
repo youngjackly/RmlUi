@@ -1,14 +1,10 @@
-#include "../../Include/RmlUi/Core/XMLParser.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/Factory.h"
-#include "../../Include/RmlUi/Core/Log.h"
+module;
 #include "../../Include/RmlUi/Core/Profiling.h"
-#include "../../Include/RmlUi/Core/Stream.h"
-#include "../../Include/RmlUi/Core/Types.h"
-#include "../../Include/RmlUi/Core/URL.h"
-#include "../../Include/RmlUi/Core/XMLNodeHandler.h"
-#include "ControlledLifetimeResource.h"
-#include "DocumentHeader.h"
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :controlledLifetimeResource;
+import :documentHeader;
 
 namespace Rml {
 

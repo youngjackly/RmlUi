@@ -1,12 +1,9 @@
-#include "DecoratorStarfield.h"
-#include "GameDetails.h"
-#include "Sprite.h"
-#include <RmlUi/Core/Core.h>
-#include <RmlUi/Core/Element.h>
-#include <RmlUi/Core/ElementUtilities.h>
-#include <RmlUi/Core/Math.h>
-#include <RmlUi/Core/PropertyDefinition.h>
-#include <RmlUi/Core/SystemInterface.h>
+module invaders;
+
+import :starfield;
+import :sprite;
+import :gameDetail;
+import std.compat;
 
 DecoratorStarfield::~DecoratorStarfield() {}
 

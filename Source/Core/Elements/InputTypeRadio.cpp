@@ -1,8 +1,6 @@
-#include "InputTypeRadio.h"
-#include "../../../Include/RmlUi/Core/ElementDocument.h"
-#include "../../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../../Include/RmlUi/Core/Elements/ElementForm.h"
-#include "../../../Include/RmlUi/Core/Elements/ElementFormControlInput.h"
+module rml.core;
+
+import :inputTypeRadio;
 
 namespace Rml {
 

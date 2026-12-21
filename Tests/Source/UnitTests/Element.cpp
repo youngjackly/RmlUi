@@ -1,14 +1,10 @@
-#include "../../../Source/Core/TransformState.h"
-#include "../Common/Mocks.h"
-#include "../Common/TestsInterface.h"
-#include "../Common/TestsShell.h"
-#include "../Common/TypesToString.h"
-#include <RmlUi/Core/Context.h>
-#include <RmlUi/Core/Element.h>
-#include <RmlUi/Core/ElementDocument.h>
-#include <RmlUi/Core/ElementScroll.h>
-#include <RmlUi/Core/Factory.h>
+module;
 #include <doctest.h>
+#include <trompeloeil.hpp>
+module rml.core;
+
+import :transformState;
+import test_common;
 
 using namespace Rml;
 

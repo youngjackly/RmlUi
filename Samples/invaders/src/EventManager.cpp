@@ -1,12 +1,10 @@
-#include "EventManager.h"
-#include "EventHandler.h"
-#include "GameDetails.h"
-#include <RmlUi/Core/Context.h>
-#include <RmlUi/Core/ElementDocument.h>
-#include <RmlUi/Core/ElementUtilities.h>
-#include <RmlUi_Backend.h>
-#include <Shell.h>
+module invaders;
 
+import :eventManager;
+import std.compat;
+import :gameDetail;
+import :eventHandler;
+import backend;
 // The game's element context (declared in main.cpp).
 extern Rml::Context* context;
 

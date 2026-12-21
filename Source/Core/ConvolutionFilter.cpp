@@ -1,7 +1,12 @@
-#include "../../Include/RmlUi/Core/ConvolutionFilter.h"
+module;
 #include "../../Include/RmlUi/Core/Profiling.h"
+#include "../../Include/RmlUi/Core/Header.h"
 #include <float.h>
 #include <string.h>
+
+module rml.core;
+
+import :convolutionFilter;
 
 namespace Rml {
 

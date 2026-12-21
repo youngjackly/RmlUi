@@ -1,13 +1,15 @@
-#include "FontFaceHandleDefault.h"
+module;
 #include "../../../Include/RmlUi/Core/Profiling.h"
-#include "../../../Include/RmlUi/Core/StringUtilities.h"
-#include "../../../Include/RmlUi/Core/StyleTypes.h"
-#include "../TextureLayout.h"
-#include "FontFaceLayer.h"
-#include "FontProvider.h"
-#include "FreeTypeInterface.h"
-#include <algorithm>
-#include <numeric>
+#include "../../../Include/RmlUi/Core/Header.h"
+//#include <algorithm>
+//#include <numeric>
+
+module rml.core;
+
+import :fontFaceHandleDefault;
+import :freeTypeInterface;
+import :fontFaceLayer;
+import :fontProvider;
 
 namespace Rml {
 

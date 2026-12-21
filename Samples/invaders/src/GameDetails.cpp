@@ -1,4 +1,6 @@
-#include "GameDetails.h"
+module invaders;
+
+import :gameDetail;
 
 static GameDetails::Difficulty difficulty = GameDetails::EASY;
 static Rml::Colourb colour = Rml::Colourb(255, 0, 0);

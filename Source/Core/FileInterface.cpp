@@ -1,5 +1,6 @@
-#include "../../Include/RmlUi/Core/FileInterface.h"
-#include "../../Include/RmlUi/Core/Log.h"
+module;
+#include <stdio.h>
+module rml.core;
 
 namespace Rml {
 

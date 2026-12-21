@@ -1,6 +1,4 @@
-#include <type_traits>
-
-namespace Rml {
+export namespace Rml {
 
 template <typename Type>
 Vector4<Type>::Vector4() : x{}, y{}, z{}, w{}

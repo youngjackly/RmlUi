@@ -1,8 +1,8 @@
-#include "../../Include/RmlUi/Core/Math.h"
-#include "../../Include/RmlUi/Core/Types.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
 #include <cmath>
 #include <cstdlib>
-
+module rml.core;
 namespace Rml {
 
 namespace Math {

@@ -1,10 +1,9 @@
-#include "InputTypeText.h"
-#include "../../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../../Include/RmlUi/Core/Elements/ElementFormControlInput.h"
-#include "../../../Include/RmlUi/Core/PropertyIdSet.h"
-#include "../../../Include/RmlUi/Core/StyleSheetSpecification.h"
-#include "WidgetTextInputSingleLine.h"
-#include "WidgetTextInputSingleLinePassword.h"
+module rml.core;
+
+import :inputTypeText;
+import :widgetTextInput;
+import :widgetTextInputSingleLine;
+import :widgetTextInputSingleLinePassword;
 
 namespace Rml {
 

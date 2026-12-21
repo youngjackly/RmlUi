@@ -1,10 +1,8 @@
-#include "EventHandlerHighScore.h"
-#include "EventManager.h"
-#include "GameDetails.h"
-#include "HighScores.h"
-#include <RmlUi/Core/ElementDocument.h>
-#include <RmlUi/Core/ElementUtilities.h>
-#include <RmlUi/Core/Input.h>
+module invaders;
+
+import :eventHandlerScore;
+import :gameDetail;
+import :highScores;
 
 EventHandlerHighScore::EventHandlerHighScore() {}
 

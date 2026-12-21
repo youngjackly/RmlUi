@@ -1,6 +1,6 @@
-#include "../../../Include/RmlUi/Core/Elements/ElementTabSet.h"
-#include "../../../Include/RmlUi/Core/Factory.h"
-#include "../../../Include/RmlUi/Core/Math.h"
+module;
+#include "../../../Include/RmlUi/Core/Header.h"
+module rml.core;
 
 namespace Rml {
 

@@ -1,13 +1,12 @@
-#include "BlockFormattingContext.h"
-#include "../../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../../Include/RmlUi/Core/Element.h"
+module;
 #include "../../../Include/RmlUi/Core/Profiling.h"
-#include "../../../Include/RmlUi/Core/PropertyDefinition.h"
-#include "../../../Include/RmlUi/Core/StyleSheetSpecification.h"
-#include "../../../Include/RmlUi/Core/SystemInterface.h"
-#include "BlockContainer.h"
-#include "FloatedBoxSpace.h"
-#include "LayoutDetails.h"
+#include "../../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :layoutDetails;
+import :layoutBox;
+import :blockContainer;
+import :blockFormattingContex;
 
 namespace Rml {
 

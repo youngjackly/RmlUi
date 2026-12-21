@@ -1,6 +1,6 @@
-#include "../../Include/RmlUi/Core/DataTypeRegister.h"
-#include "../../Include/RmlUi/Core/StringUtilities.h"
-#include "../../Include/RmlUi/Core/Variant.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
 
 namespace Rml {
 

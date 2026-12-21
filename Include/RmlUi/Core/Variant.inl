@@ -1,4 +1,4 @@
-namespace Rml {
+export namespace Rml {
 
 inline Variant::Type Variant::GetType() const
 {

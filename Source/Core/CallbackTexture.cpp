@@ -1,6 +1,8 @@
-#include "../../Include/RmlUi/Core/CallbackTexture.h"
-#include "../../Include/RmlUi/Core/Texture.h"
-#include "RenderManagerAccess.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :renderManagerAccess;
 
 namespace Rml {
 

@@ -1,8 +1,9 @@
-#include "../include/RendererExtensions.h"
-#include <RmlUi/Core/Core.h>
-#include <RmlUi/Core/Log.h>
+module;
 #include <RmlUi/Core/Platform.h>
-#include <RmlUi/Core/Traits.h>
+
+module rml.shell;
+
+import backend;
 
 #if defined RMLUI_RENDERER_GL2
 
@@ -32,8 +33,6 @@
 	#include <RmlUi_Renderer_DX12.h>
 
 #elif defined RMLUI_RENDERER_VK
-
-	#include <RmlUi_Renderer_VK.h>
 
 #endif
 

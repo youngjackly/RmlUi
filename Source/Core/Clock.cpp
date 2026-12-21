@@ -1,6 +1,8 @@
-#include "Clock.h"
-#include "../../Include/RmlUi/Core/Core.h"
-#include "../../Include/RmlUi/Core/SystemInterface.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :clock;
 
 namespace Rml {
 

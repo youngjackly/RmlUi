@@ -1,13 +1,8 @@
-#include "DecoratorDefender.h"
-#include <RmlUi/Core/Core.h>
-#include <RmlUi/Core/Element.h>
-#include <RmlUi/Core/Geometry.h>
-#include <RmlUi/Core/Math.h>
-#include <RmlUi/Core/MeshUtilities.h>
-#include <RmlUi/Core/PropertyDefinition.h>
-#include <RmlUi/Core/RenderManager.h>
-#include <RmlUi/Core/Texture.h>
-#include <RmlUi/Core/Types.h>
+module invaders;
+
+import :decoratorDefender;
+import rml.core;
+import std;
 
 struct DecoratorDefenderElementData {
 	Rml::Texture texture;

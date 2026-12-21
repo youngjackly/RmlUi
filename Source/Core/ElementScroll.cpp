@@ -1,12 +1,7 @@
-#include "../../Include/RmlUi/Core/ElementScroll.h"
-#include "../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../Include/RmlUi/Core/Context.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../Include/RmlUi/Core/Event.h"
-#include "../../Include/RmlUi/Core/Factory.h"
-#include "Layout/LayoutDetails.h"
-#include "WidgetScroll.h"
+module rml.core;
+
+import :widgetscroll;
+import :layoutDetails;
 
 namespace Rml {
 

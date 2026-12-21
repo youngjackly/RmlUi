@@ -1,24 +1,16 @@
-#include "../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../Include/RmlUi/Core/Context.h"
-#include "../../Include/RmlUi/Core/Core.h"
-#include "../../Include/RmlUi/Core/DecorationTypes.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/ElementScroll.h"
-#include "../../Include/RmlUi/Core/Factory.h"
-#include "../../Include/RmlUi/Core/FontEngineInterface.h"
-#include "../../Include/RmlUi/Core/Math.h"
-#include "../../Include/RmlUi/Core/RenderManager.h"
-#include "../../Include/RmlUi/Core/TextShapingContext.h"
-#include "DataController.h"
-#include "DataModel.h"
-#include "DataView.h"
-#include "ElementBackgroundBorder.h"
-#include "ElementStyle.h"
-#include "Layout/LayoutDetails.h"
-#include "Layout/LayoutEngine.h"
-#include "TransformState.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
 #include <limits>
+module rml.core;
+
+import :layoutEngine;
+import :elementStyle;
+import :dataController;
+import :dataModel;
+import :layoutDetails;
+import :transformState;
+import :elementBackgroundBorder;
+import :dataView;
 
 namespace Rml {
 

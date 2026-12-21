@@ -1,7 +1,9 @@
-#include "../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "ComputeProperty.h"
-#include "ElementStyle.h"
+
+module rml.core;
+
+import :property;
+import :computeProperty;
+import :elementStyle;
 
 namespace Rml {
 

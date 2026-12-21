@@ -1,6 +1,7 @@
-#include "RenderManagerAccess.h"
-#include "../../Include/RmlUi/Core/Texture.h"
-#include "TextureDatabase.h"
+module rml.core;
+
+import :renderManagerAccess;
+import :textureDatabase;
 
 namespace Rml {
 

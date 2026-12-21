@@ -1,6 +1,6 @@
-#include <RmlUi/Core/Types.h>
-#include <RmlUi/Core/Variant.h>
 #include <doctest.h>
+
+import test_common;
 
 using namespace Rml;
 

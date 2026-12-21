@@ -1,15 +1,6 @@
-#include "../Common/Mocks.h"
-#include "../Common/TestsInterface.h"
-#include "../Common/TestsShell.h"
-#include <RmlUi/Core/ComputedValues.h>
-#include <RmlUi/Core/Context.h>
-#include <RmlUi/Core/DataModelHandle.h>
-#include <RmlUi/Core/Element.h>
-#include <RmlUi/Core/ElementDocument.h>
-#include <RmlUi/Core/Elements/ElementFormControlSelect.h>
-#include <RmlUi/Core/Factory.h>
-#include <algorithm>
 #include <doctest.h>
+#include <trompeloeil/sequence.hpp>
+import test_common;
 
 using namespace Rml;
 

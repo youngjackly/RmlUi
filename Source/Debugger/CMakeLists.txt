@@ -1,28 +1,34 @@
 add_library(rmlui_debugger
-	BeaconSource.h
-	CommonSource.h
 	Debugger.cpp
 	DebuggerPlugin.cpp
-	DebuggerPlugin.h
 	DebuggerSystemInterface.cpp
-	DebuggerSystemInterface.h
 	ElementContextHook.cpp
-	ElementContextHook.h
 	ElementDataModels.cpp
-	ElementDataModels.h
 	ElementDebugDocument.cpp
-	ElementDebugDocument.h
 	ElementInfo.cpp
-	ElementInfo.h
 	ElementLog.cpp
-	ElementLog.h
-	FontSource.h
 	Geometry.cpp
-	Geometry.h
-	InfoSource.h
-	LogSource.h
-	MenuSource.h
 )
+
+target_sources(rmlui_debugger PUBLIC FILE_SET CXX_MODULES BASE_DIRS ../.. FILES
+	BeaconSource.ixx
+	CommonSource.ixx
+	DataModelsSource.ixx
+	DebuggerPlugin.ixx
+	DebuggerSystemInterface.ixx
+	ElementContextHook.ixx
+	ElementDataModels.ixx
+	ElementDebugDocument.ixx
+	ElementInfo.ixx
+	ElementLog.ixx
+	FontSource.ixx
+	Geometry.ixx
+	InfoSource.ixx
+	LogSource.ixx
+	MenuSource.ixx
+	"../../Include/RmlUi/Debugger/Debugger.ixx"
+)
+
 
 set_common_target_options(rmlui_debugger)
 
@@ -36,7 +42,6 @@ target_include_directories(rmlui_debugger INTERFACE
 # Setting them as PRIVATE so that it's addition doesn't propagate, it won't affect availability since
 # the entire include directory has already been declared as public
 target_sources(rmlui_debugger PRIVATE
-	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Debugger/Debugger.h"
 	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Debugger/Header.h"
 	"${PROJECT_SOURCE_DIR}/Include/RmlUi/Debugger.h"
 )
@@ -67,5 +72,6 @@ install(TARGETS rmlui_debugger
 	RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
 	LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
 	ARCHIVE DESTINATION ${CMAKE_INSTALL_LIBDIR}
+	FILE_SET CXX_MODULES DESTINATION include
 )
 install_target_pdb(rmlui_debugger)

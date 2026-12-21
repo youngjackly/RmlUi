@@ -1,11 +1,10 @@
-#include "Defender.h"
-#include "Game.h"
-#include "GameDetails.h"
-#include "Invader.h"
-#include "Mothership.h"
-#include "Shield.h"
-#include "Sprite.h"
-#include <Shell.h>
+module invaders;
+
+import :defender;
+import :sprite;
+import :gameDetail;
+import :shield;
+import :invader;
 
 const float UPDATE_FREQ = 0.01f;
 const float MOVEMENT_SPEED = 300;

@@ -1,5 +1,9 @@
-#include "ElementContextHook.h"
-#include "DebuggerPlugin.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.debugger;
+
+import :elementContexHook;
+import :debuggerPlugin;
 
 namespace Rml {
 namespace Debugger {

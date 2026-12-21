@@ -1,12 +1,7 @@
-#include "ElementGame.h"
-#include "Defender.h"
-#include "EventManager.h"
-#include "Game.h"
-#include <RmlUi/Core/Context.h>
-#include <RmlUi/Core/Core.h>
-#include <RmlUi/Core/ElementDocument.h>
-#include <RmlUi/Core/Input.h>
-#include <RmlUi/Core/SystemInterface.h>
+module invaders;
+
+import :elementGame;
+import :defender;
 
 ElementGame::ElementGame(const Rml::String& tag) : Rml::Element(tag)
 {

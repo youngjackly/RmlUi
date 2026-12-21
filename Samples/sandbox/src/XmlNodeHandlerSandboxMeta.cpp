@@ -1,7 +1,6 @@
-#include "XmlNodeHandlerSandboxMeta.h"
-#include <RmlUi/Core/Types.h>
-#include <RmlUi/Core/XMLNodeHandler.h>
-#include <RmlUi/Core/XMLParser.h>
+module sandbox;
+
+import :xmlNodeHandlerSandboxMeta;
 
 XMLNodeHandlerSandboxMeta::XMLNodeHandlerSandboxMeta() {}
 XMLNodeHandlerSandboxMeta::~XMLNodeHandlerSandboxMeta() {}

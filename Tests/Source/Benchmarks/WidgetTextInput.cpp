@@ -1,12 +1,7 @@
-#include "../Common/TestsInterface.h"
-#include "../Common/TestsShell.h"
-#include <RmlUi/Core/Context.h>
-#include <RmlUi/Core/Element.h>
-#include <RmlUi/Core/ElementDocument.h>
-#include <RmlUi/Core/Elements/ElementFormControlTextArea.h>
-#include <RmlUi/Core/Types.h>
 #include <doctest.h>
 #include <nanobench.h>
+
+import test_common;
 
 using namespace ankerl;
 using namespace Rml;

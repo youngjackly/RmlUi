@@ -1,16 +1,12 @@
-#include "TestViewer.h"
-#include "../Common/TestsShell.h"
-#include "TestConfig.h"
-#include "XmlNodeHandlers.h"
-#include <RmlUi/Core/Context.h>
-#include <RmlUi/Core/Core.h>
-#include <RmlUi/Core/Element.h>
-#include <RmlUi/Core/ElementDocument.h>
-#include <RmlUi/Core/FileInterface.h>
-#include <RmlUi/Core/SystemInterface.h>
-#include <RmlUi/Core/Types.h>
-#include <RmlUi/Core/XMLParser.h>
-#include <Shell.h>
+module;
+#include <RmlUi/Core/Header.h>
+module visualTests;
+
+import test_common;
+import :xmlNodeHandlers;
+import rml.core;
+import :testViewer;
+import std;
 
 using namespace Rml;
 

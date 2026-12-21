@@ -1,4 +1,4 @@
-#include "../../Include/RmlUi/Core/Plugin.h"
+module rml.core;
 
 namespace Rml {
 

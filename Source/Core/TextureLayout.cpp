@@ -1,7 +1,8 @@
-#include "TextureLayout.h"
-#include "TextureLayoutRectangle.h"
-#include "TextureLayoutTexture.h"
-#include <algorithm>
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :textureLayout;
 
 namespace Rml {
 

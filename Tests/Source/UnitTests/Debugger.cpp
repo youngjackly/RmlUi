@@ -1,11 +1,10 @@
-#include "../../../Source/Debugger/ElementInfo.h"
-#include "../Common/TestsShell.h"
-#include <RmlUi/Core/Context.h>
-#include <RmlUi/Core/Core.h>
-#include <RmlUi/Core/ElementDocument.h>
-#include <RmlUi/Debugger.h>
-#include <algorithm>
+module;
 #include <doctest.h>
+
+module rml.debugger;
+
+import :elementInfo;
+import test_common;
 
 using namespace Rml;
 

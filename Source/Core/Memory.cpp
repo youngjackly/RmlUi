@@ -1,7 +1,11 @@
-#include "Memory.h"
-#include <memory>
+module;
+#include "../../Include/RmlUi/Core/Header.h"
 #include <stdint.h>
 #include <stdlib.h>
+
+module rml.core;
+
+import :memory;
 
 namespace Rml {
 

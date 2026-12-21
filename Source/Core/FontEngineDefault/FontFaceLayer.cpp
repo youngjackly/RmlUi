@@ -1,8 +1,9 @@
-#include "FontFaceLayer.h"
-#include "../../../Include/RmlUi/Core/RenderManager.h"
-#include "FontFaceHandleDefault.h"
-#include <string.h>
-#include <type_traits>
+module;
+#include "../../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :fontFaceLayer;
+import :fontFaceHandleDefault;
 
 namespace Rml {
 

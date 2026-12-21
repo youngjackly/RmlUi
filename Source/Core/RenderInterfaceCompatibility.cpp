@@ -1,5 +1,4 @@
-#include "../../Include/RmlUi/Core/RenderInterfaceCompatibility.h"
-#include "../../Include/RmlUi/Core/Math.h"
+module rml.core;
 
 namespace Rml {
 

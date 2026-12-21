@@ -1,6 +1,6 @@
-#include "../../Include/RmlUi/Core/PropertiesIteratorView.h"
-#include "../../Include/RmlUi/Core/StyleSheetSpecification.h"
-#include "PropertiesIterator.h"
+module rml.core;
+
+import :propertiesIterator;
 
 namespace Rml {
 

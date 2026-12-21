@@ -1,5 +1,4 @@
-#include "../../Include/RmlUi/Core/EventListenerInstancer.h"
-
+module rml.core;
 namespace Rml {
 
 EventListenerInstancer::~EventListenerInstancer() {}

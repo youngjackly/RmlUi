@@ -1,10 +1,13 @@
 add_library(rmlui_tests_common STATIC
-	Mocks.h
 	TestsInterface.cpp
-	TestsInterface.h
 	TestsShell.cpp
-	TestsShell.h
-	TypesToString.h
+)
+
+target_sources(rmlui_tests_common PUBLIC FILE_SET CXX_MODULES FILES
+	Mocks.ixx
+	TestsInterface.ixx
+	TestsShell.ixx
+	TypesToString.ixx
 )
 
 set_common_target_options(rmlui_tests_common)

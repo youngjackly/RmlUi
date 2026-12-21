@@ -1,8 +1,6 @@
-#include "../../Include/RmlUi/Core/URL.h"
-#include "../../Include/RmlUi/Core/Log.h"
-#include "../../Include/RmlUi/Core/StringUtilities.h"
-#include <stdio.h>
-#include <string.h>
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
 
 namespace Rml {
 

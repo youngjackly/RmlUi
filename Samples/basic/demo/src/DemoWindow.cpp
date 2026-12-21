@@ -1,11 +1,8 @@
-#include "DemoWindow.h"
-#include "RmlUi/Core/StreamMemory.h"
-#include <RmlUi/Core/Context.h>
-#include <RmlUi/Core/ElementDocument.h>
-#include <RmlUi/Core/Elements/ElementFormControl.h>
-#include <RmlUi/Core/FileInterface.h>
-#include <RmlUi/Core/StyleSheetContainer.h>
-#include <RmlUi_Backend.h>
+module demo;
+
+import rml.core;
+import backend;
+import std.compat;
 
 bool DemoWindow::Initialize(const Rml::String& title, Rml::Context* context)
 {

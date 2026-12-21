@@ -53,3 +53,44 @@
 	// breaks ABI compatibility!!
 	#define RMLUICORE_API_INLINE inline
 #endif
+
+#define RMLUI_RTTI_Declare(NAME)                     \
+	using RttiClassType = NAME;                      \
+	using RttiParentClassType = NAME;                \
+	static Rml::ClassId GetStaticClassIdentifier();  \
+	virtual Rml::ClassId GetClassIdentifier() const; \
+	virtual bool IsClass(Rml::ClassId type_identifier) const;
+
+#define RMLUI_RTTI_DeclareWithParent(NAME, PARENT)                                       \
+	using RttiClassType = NAME;                                                          \
+	using RttiParentClassType = PARENT;                                                  \
+	static_assert(std::is_same_v<typename PARENT::RttiClassType, PARENT>,                \
+		"Parent does not implement RMLUI_RTTI_Declare or RMLUI_RTTI_DeclareWithParent"); \
+	static Rml::ClassId GetStaticClassIdentifier();                                      \
+	Rml::ClassId GetClassIdentifier() const override;                                    \
+	bool IsClass(Rml::ClassId type_identifier) const override;
+
+#define RMLUI_RTTI_Define(NAME)                                                           \
+	Rml::ClassId NAME::GetStaticClassIdentifier()                                         \
+	{                                                                                     \
+		static int dummy;                                                                 \
+		return &dummy;                                                                    \
+	}                                                                                     \
+	Rml::ClassId NAME::GetClassIdentifier() const                                         \
+	{                                                                                     \
+		return GetStaticClassIdentifier();                                                \
+	}                                                                                     \
+	bool NAME::IsClass(Rml::ClassId type_identifier) const                                \
+	{                                                                                     \
+		if constexpr (!std::is_same_v<NAME, NAME::RttiParentClassType>)                   \
+		{                                                                                 \
+			return type_identifier == GetStaticClassIdentifier() || RttiParentClassType::IsClass(type_identifier);\
+		}                                                                                 \
+		else                                                                              \
+		{                                                                                 \
+			return type_identifier == GetStaticClassIdentifier();                         \
+		}                                                                                 \
+	}
+
+#define RMLUI_LOG_TYPE_ERROR(T, msg) RMLUI_ERRORMSG((String(msg) + String("\nT: ") + String(rmlui_type_name<T>())).c_str())
+#define RMLUI_LOG_TYPE_ERROR_ASSERT(T, val, msg) RMLUI_ASSERTMSG((val), (String(msg) + String("\nT: ") + String(rmlui_type_name<T>())).c_str())

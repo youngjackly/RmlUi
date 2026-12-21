@@ -1,6 +1,4 @@
-#include "Inventory.h"
-#include "DragListener.h"
-#include <RmlUi/Core/Factory.h>
+module demo.drag;
 
 Inventory::Inventory(const Rml::String& title, const Rml::Vector2f& position, Rml::Context* context)
 {

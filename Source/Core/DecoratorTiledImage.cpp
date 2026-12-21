@@ -1,8 +1,6 @@
-#include "DecoratorTiledImage.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/Geometry.h"
-#include "../../Include/RmlUi/Core/MeshUtilities.h"
-#include "../../Include/RmlUi/Core/RenderManager.h"
+module rml.core;
+
+import :decoratorTiledImage;
 
 namespace Rml {
 

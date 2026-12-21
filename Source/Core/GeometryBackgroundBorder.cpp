@@ -1,8 +1,9 @@
-#include "GeometryBackgroundBorder.h"
-#include "../../Include/RmlUi/Core/Box.h"
-#include "../../Include/RmlUi/Core/Math.h"
-#include <algorithm>
+module;
+#include "../../Include/RmlUi/Core/Header.h"
 #include <float.h>
+module rml.core;
+
+import :geometryBackgroundBorder;
 
 namespace Rml {
 

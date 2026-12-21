@@ -1,7 +1,9 @@
-#include "XmlNodeHandlers.h"
-#include <RmlUi/Core/Types.h>
-#include <RmlUi/Core/XMLNodeHandler.h>
-#include <RmlUi/Core/XMLParser.h>
+module;
+#include <RmlUi/Core/Header.h>
+module visualTests;
+
+import std;
+import :xmlNodeHandlers;
 
 using namespace Rml;
 

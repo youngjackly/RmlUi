@@ -1,8 +1,8 @@
-#include "FontEngineInterfaceBitmap.h"
-#include <RmlUi/Core.h>
-#include <RmlUi/Debugger.h>
-#include <RmlUi_Backend.h>
-#include <Shell.h>
+import demo.bitmap_font;
+import rml.shell;
+import backend;
+import rml.core;
+import rml.debugger;
 
 /*
 

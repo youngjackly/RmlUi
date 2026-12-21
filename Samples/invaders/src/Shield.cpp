@@ -1,8 +1,8 @@
-#include "Shield.h"
-#include "Game.h"
-#include "GameDetails.h"
-#include "Sprite.h"
-#include <RmlUi/Core/Math.h>
+module invaders;
+
+import :shield;
+import :gameDetail;
+import :sprite;
 
 const int MAX_HEALTH = 4;
 

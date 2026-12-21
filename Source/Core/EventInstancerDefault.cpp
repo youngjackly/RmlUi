@@ -1,5 +1,6 @@
-#include "EventInstancerDefault.h"
-#include "../../Include/RmlUi/Core/Event.h"
+module rml.core;
+
+import :eventInstancerDefault;
 
 namespace Rml {
 

@@ -1,4 +1,6 @@
-#include "../../Include/RmlUi/Core/XMLNodeHandler.h"
+module rml.core;
+
+import :XMLNodeHandler;
 
 namespace Rml {
 

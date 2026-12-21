@@ -1,4 +1,4 @@
-#include "../../Include/RmlUi/Core/Traits.h"
+module rml.core;
 
 namespace Rml {
 

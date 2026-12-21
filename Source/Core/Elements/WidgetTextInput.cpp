@@ -1,25 +1,13 @@
-#include "WidgetTextInput.h"
-#include "../../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../../Include/RmlUi/Core/Context.h"
-#include "../../../Include/RmlUi/Core/Core.h"
-#include "../../../Include/RmlUi/Core/ElementScroll.h"
-#include "../../../Include/RmlUi/Core/ElementText.h"
-#include "../../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../../Include/RmlUi/Core/Elements/ElementFormControl.h"
-#include "../../../Include/RmlUi/Core/Factory.h"
-#include "../../../Include/RmlUi/Core/FontEngineInterface.h"
-#include "../../../Include/RmlUi/Core/Input.h"
-#include "../../../Include/RmlUi/Core/Math.h"
-#include "../../../Include/RmlUi/Core/MeshUtilities.h"
-#include "../../../Include/RmlUi/Core/StringUtilities.h"
-#include "../../../Include/RmlUi/Core/SystemInterface.h"
-#include "../../../Include/RmlUi/Core/TextInputContext.h"
-#include "../../../Include/RmlUi/Core/TextInputHandler.h"
-#include "../Clock.h"
-#include "../ElementStyle.h"
-#include "ElementTextSelection.h"
-#include <algorithm>
+module;
+#include "../../../Include/RmlUi/Core/Header.h"
 #include <limits.h>
+#include <float.h>
+module rml.core;
+
+import :widgetTextInput;
+import :clock;
+import :elementTextSelection;
+import :elementStyle;
 
 namespace Rml {
 

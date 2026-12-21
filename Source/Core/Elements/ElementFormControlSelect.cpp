@@ -1,8 +1,8 @@
-#include "../../../Include/RmlUi/Core/Elements/ElementFormControlSelect.h"
-#include "../../../Include/RmlUi/Core/ElementText.h"
-#include "../../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../../Include/RmlUi/Core/Event.h"
-#include "WidgetDropDown.h"
+module;
+#include "../../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :widgetDropdown;
 
 namespace Rml {
 

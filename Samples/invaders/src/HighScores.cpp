@@ -1,9 +1,9 @@
-#include "HighScores.h"
-#include <RmlUi/Core/Context.h>
-#include <RmlUi/Core/DataModelHandle.h>
-#include <RmlUi/Core/TypeConverter.h>
-#include <algorithm>
-#include <stdio.h>
+module;
+#include <RmlUi/Core/Header.h>
+module invaders;
+
+import :highScores;
+import std.compat;
 
 HighScores* HighScores::instance = nullptr;
 

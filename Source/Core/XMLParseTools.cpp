@@ -1,12 +1,8 @@
-#include "XMLParseTools.h"
-#include "../../Include/RmlUi/Core/ElementDocument.h"
-#include "../../Include/RmlUi/Core/StreamMemory.h"
-#include "../../Include/RmlUi/Core/StringUtilities.h"
-#include "../../Include/RmlUi/Core/Types.h"
-#include "Template.h"
-#include "TemplateCache.h"
-#include <ctype.h>
-#include <string.h>
+module rml.core;
+
+import :XMLParseTools;
+import :templateCache;
+import :templateclass;
 
 namespace Rml {
 

@@ -1,7 +1,7 @@
-#include "SandboxStorage.h"
-#include <RmlUi/Core/Log.h>
-#include <RmlUi/Core/StringUtilities.h>
-#include <cstdio>
+module;
+#include <stdio.h>
+module sandbox;
+
 
 SandboxFileInterface::SandboxFileInterface(const Rml::String& root) : ShellFileInterface(root) {}
 

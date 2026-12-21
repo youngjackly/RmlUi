@@ -1,15 +1,14 @@
-#include "DataExpression.h"
-#include "../../Include/RmlUi/Core/DataModelHandle.h"
-#include "../../Include/RmlUi/Core/Event.h"
-#include "../../Include/RmlUi/Core/Profiling.h"
-#include "../../Include/RmlUi/Core/Variant.h"
-#include "DataModel.h"
-#include <stack>
-
+module;
+#include <RmlUi/Core/Profiling.h>
+#include <RmlUi/Core/Header.h>
 #ifdef _MSC_VER
 	#pragma warning(default : 4061)
 	#pragma warning(default : 4062)
 #endif
+module rml.core;
+
+import :dataExpression;
+import :dataModel;
 
 namespace Rml {
 

@@ -1,10 +1,8 @@
-#include <RmlUi/Core.h>
-#include <RmlUi/Debugger.h>
-#include <RmlUi_Backend.h>
-#include <Shell.h>
-#include <algorithm>
-#include <cmath>
-#include <cstdlib>
+import rml.shell;
+import rml.core;
+import rml.debugger;
+import backend;
+import std.compat;
 
 namespace {
 

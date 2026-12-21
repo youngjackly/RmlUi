@@ -1,7 +1,10 @@
-#include "TemplateCache.h"
-#include "../../Include/RmlUi/Core/Log.h"
-#include "StreamFile.h"
-#include "Template.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :templateCache;
+import :templateclass;
+import :streamFile;
 
 namespace Rml {
 

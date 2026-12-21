@@ -1,6 +1,8 @@
-#include "TransformUtilities.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/TransformPrimitive.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :transformUtilities;
 
 namespace Rml {
 

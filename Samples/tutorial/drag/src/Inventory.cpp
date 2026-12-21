@@ -1,5 +1,6 @@
-#include "Inventory.h"
-#include <RmlUi/Core/Factory.h>
+module tutorial.drag;
+
+import std;
 
 Inventory::Inventory(const Rml::String& title, const Rml::Vector2f& position, Rml::Context* context)
 {

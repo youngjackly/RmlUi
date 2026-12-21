@@ -1,8 +1,6 @@
-#include "WidgetTextInputSingleLine.h"
-#include "../../../Include/RmlUi/Core/Dictionary.h"
-#include "../../../Include/RmlUi/Core/ElementText.h"
-#include "../../../Include/RmlUi/Core/Elements/ElementFormControl.h"
-#include <algorithm>
+module rml.core;
+
+import :widgetTextInputSingleLine;
 
 namespace Rml {
 

@@ -1,6 +1,8 @@
-#include "PropertyParserBoxShadow.h"
-#include "../../Include/RmlUi/Core/DecorationTypes.h"
-#include "../../Include/RmlUi/Core/StringUtilities.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :propertyParserBoxShadow;
 
 namespace Rml {
 

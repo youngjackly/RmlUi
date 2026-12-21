@@ -1,15 +1,9 @@
-#include "RmlUi_Renderer_VK.h"
-#include "RmlUi_Vulkan/ShadersCompiledSPV.h"
-#include <RmlUi/Core/Core.h>
-#include <RmlUi/Core/DecorationTypes.h>
-#include <RmlUi/Core/FileInterface.h>
-#include <RmlUi/Core/Log.h>
-#include <RmlUi/Core/Math.h>
-#include <RmlUi/Core/Mesh.h>
-#include <RmlUi/Core/MeshUtilities.h>
-#include <RmlUi/Core/Platform.h>
+module;
+#include <RmlUi/Core/Header.h>
 #include <RmlUi/Core/Profiling.h>
-#include <RmlUi/Core/SystemInterface.h>
+#include "RmlUi_Vulkan/ShadersCompiledSPV.h"
+//#include <RmlUi/Core/Platform.h>
+//#include <RmlUi/Core/Profiling.h>
 #include <algorithm>
 #include <math.h>
 #include <string.h>
@@ -20,6 +14,8 @@
 #define GLAD_VULKAN_IMPLEMENTATION
 #define VMA_IMPLEMENTATION
 #include "RmlUi_Include_Vulkan.h"
+
+module backend;
 
 // AlignUp(314, 256) = 512
 template <typename T>

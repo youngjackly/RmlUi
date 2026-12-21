@@ -1,20 +1,16 @@
-#include "DebuggerPlugin.h"
-#include "../../Include/RmlUi/Core/Context.h"
-#include "../../Include/RmlUi/Core/Core.h"
-#include "../../Include/RmlUi/Core/ElementInstancer.h"
-#include "../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../Include/RmlUi/Core/Factory.h"
-#include "../../Include/RmlUi/Core/Types.h"
-#include "DebuggerSystemInterface.h"
-#include "ElementContextHook.h"
-#include "ElementDataModels.h"
-#include "ElementDebugDocument.h"
-#include "ElementInfo.h"
-#include "ElementLog.h"
-#include "FontSource.h"
-#include "Geometry.h"
-#include "MenuSource.h"
-#include <stack>
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.debugger;
+
+import :debuggerSystemInterface;
+import :debuggerPlugin;
+import :elementContexHook;
+import :elementInfo;
+import :geometry;
+import :fontSource;
+import :elementLog;
+import :menusource;
+import :elementDataModels;
 
 namespace Rml {
 namespace Debugger {

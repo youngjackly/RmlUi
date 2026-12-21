@@ -1,18 +1,12 @@
-#include "SandboxStorage.h"
-#include "SandboxSystemInterface.h"
-#include "SandboxWindow.h"
-#include <RmlUi/Core/Core.h>
-#include <RmlUi/Core/ElementDocument.h>
-#include <RmlUi/Debugger.h>
-#include <PlatformExtensions.h>
-#include <RmlUi_Backend.h>
-#include <Shell.h>
-
+module sandbox;
+import backend;
+import rml.shell;
+import rml.debugger;
 #if defined RMLUI_PLATFORM_WIN32
 	#include <RmlUi_Include_Windows.h>
 int APIENTRY WinMain(HINSTANCE /*instance_handle*/, HINSTANCE /*previous_instance_handle*/, char* /*command_line*/, int /*command_show*/)
 #else
-int main(int /*argc*/, char** /*argv*/)
+extern "C++" int main(int /*argc*/, char** /*argv*/)
 #endif
 {
 	const int width = 1600;

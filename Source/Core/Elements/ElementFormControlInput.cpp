@@ -1,11 +1,14 @@
-#include "../../../Include/RmlUi/Core/Elements/ElementFormControlInput.h"
-#include "../../../Include/RmlUi/Core/Event.h"
-#include "InputTypeButton.h"
-#include "InputTypeCheckbox.h"
-#include "InputTypeRadio.h"
-#include "InputTypeRange.h"
-#include "InputTypeSubmit.h"
-#include "InputTypeText.h"
+module;
+#include "../../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :inputType;
+import :inputTypeText;
+import :inputTypeRadio;
+import :inputTypecheckBox;
+import :inputTypeRange;
+import :inputTypeSubmit;
+import :inputTypeButton;
 
 namespace Rml {
 

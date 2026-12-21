@@ -1,16 +1,9 @@
-#include "WidgetDropDown.h"
-#include "../../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../../Include/RmlUi/Core/Context.h"
-#include "../../../Include/RmlUi/Core/ElementDocument.h"
-#include "../../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../../Include/RmlUi/Core/Elements/ElementFormControl.h"
-#include "../../../Include/RmlUi/Core/Event.h"
-#include "../../../Include/RmlUi/Core/Factory.h"
-#include "../../../Include/RmlUi/Core/Input.h"
-#include "../../../Include/RmlUi/Core/Math.h"
+module;
 #include "../../../Include/RmlUi/Core/Profiling.h"
-#include "../../../Include/RmlUi/Core/Property.h"
-#include "../DataModel.h"
+module rml.core;
+
+import :widgetDropdown;
+import :dataModel;
 
 namespace Rml {
 

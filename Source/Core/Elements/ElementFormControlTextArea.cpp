@@ -1,10 +1,8 @@
-#include "../../../Include/RmlUi/Core/Elements/ElementFormControlTextArea.h"
-#include "../../../Include/RmlUi/Core/ElementText.h"
-#include "../../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../../Include/RmlUi/Core/Math.h"
-#include "../../../Include/RmlUi/Core/PropertyIdSet.h"
-#include "../../../Include/RmlUi/Core/StyleSheetSpecification.h"
-#include "WidgetTextInputMultiLine.h"
+module;
+#include "../../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :widgetTextInputMultiline;
 
 namespace Rml {
 

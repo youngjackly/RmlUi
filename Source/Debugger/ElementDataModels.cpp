@@ -1,14 +1,15 @@
-#include "ElementDataModels.h"
-#include "../../Include/RmlUi/Core/Context.h"
-#include "../../Include/RmlUi/Core/Core.h"
-#include "../../Include/RmlUi/Core/DataModelHandle.h"
-#include "../../Include/RmlUi/Core/DataVariable.h"
-#include "../../Include/RmlUi/Core/StyleSheet.h"
-#include "../../Include/RmlUi/Core/StyleSheetSpecification.h"
-#include "../../Include/RmlUi/Core/SystemInterface.h"
-#include "CommonSource.h"
-#include "DataModelsSource.h"
-#include <algorithm>
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+//#include "CommonSource.h"
+//#include "DataModelsSource.h"
+//#include <algorithm>
+
+module rml.debugger;
+
+import rml.core;
+import :elementDataModels;
+import :dataModelsSource;
+import :commonSource;
 
 namespace Rml {
 namespace Debugger {

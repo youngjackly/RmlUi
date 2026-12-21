@@ -1,5 +1,4 @@
-#include "../include/ShellFileInterface.h"
-#include <stdio.h>
+module rml.shell;
 
 ShellFileInterface::ShellFileInterface(const Rml::String& root) : root(root) {}
 

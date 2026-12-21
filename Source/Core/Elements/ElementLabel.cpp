@@ -1,4 +1,8 @@
-#include "ElementLabel.h"
+module;
+#include "../../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :elementLabel;
 
 namespace Rml {
 

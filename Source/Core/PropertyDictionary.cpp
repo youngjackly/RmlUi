@@ -1,5 +1,6 @@
-#include "../../Include/RmlUi/Core/PropertyDictionary.h"
-#include "../../Include/RmlUi/Core/ID.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
 
 namespace Rml {
 

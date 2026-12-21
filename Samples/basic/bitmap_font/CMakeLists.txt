@@ -3,10 +3,13 @@ set(TARGET_NAME "${RMLUI_SAMPLE_PREFIX}${SAMPLE_NAME}")
 
 add_executable(${TARGET_NAME} WIN32
 	src/FontEngineBitmap.cpp
-	src/FontEngineBitmap.h
 	src/FontEngineInterfaceBitmap.cpp
-	src/FontEngineInterfaceBitmap.h
 	src/main.cpp
+)
+
+target_sources(${TARGET_NAME} PRIVATE FILE_SET CXX_MODULES FILES
+	src/FontEngineInterfaceBitmap.ixx
+	src/FontEngineBitmap.ixx
 )
 
 set_common_target_options(${TARGET_NAME})

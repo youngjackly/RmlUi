@@ -1,5 +1,11 @@
-#include "../../Include/RmlUi/Core/Box.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
 #include <string.h>
+
+module rml.core;
+
+import :debug;
+
 
 namespace Rml {
 

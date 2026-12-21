@@ -1,4 +1,6 @@
-#include "TransformState.h"
+module rml.core;
+
+import :transformState;
 
 namespace Rml {
 

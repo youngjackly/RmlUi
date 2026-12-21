@@ -1,6 +1,4 @@
-#include "../../Include/RmlUi/Core/PropertyDefinition.h"
-#include "../../Include/RmlUi/Core/Log.h"
-#include "../../Include/RmlUi/Core/StyleSheetSpecification.h"
+module rml.core;
 
 namespace Rml {
 

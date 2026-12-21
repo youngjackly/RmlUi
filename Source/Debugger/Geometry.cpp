@@ -1,9 +1,8 @@
-#include "Geometry.h"
-#include "../../Include/RmlUi/Core/Context.h"
-#include "../../Include/RmlUi/Core/Core.h"
-#include "../../Include/RmlUi/Core/Geometry.h"
-#include "../../Include/RmlUi/Core/MeshUtilities.h"
-#include "../../Include/RmlUi/Core/RenderManager.h"
+module rml.debugger;
+
+import std;
+import rml.core;
+import :geometry;
 
 namespace Rml {
 namespace Debugger {

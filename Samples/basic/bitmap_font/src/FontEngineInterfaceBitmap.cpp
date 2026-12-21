@@ -1,6 +1,4 @@
-#include "FontEngineInterfaceBitmap.h"
-#include "FontEngineBitmap.h"
-#include <RmlUi/Core.h>
+module demo.bitmap_font;
 
 void FontEngineInterfaceBitmap::Initialize()
 {

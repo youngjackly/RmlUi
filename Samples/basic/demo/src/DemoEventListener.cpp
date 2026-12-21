@@ -1,9 +1,8 @@
-#include "DemoEventListener.h"
-#include "DemoWindow.h"
-#include <RmlUi/Core/Element.h>
-#include <RmlUi/Core/Elements/ElementFormControl.h>
-#include <RmlUi/Core/Elements/ElementFormControlSelect.h>
-#include <RmlUi_Backend.h>
+module;
+#include <RmlUi/Core/Header.h>
+module demo;
+import rml.core;
+import std;
 
 DemoEventListener::DemoEventListener(const Rml::String& value, Rml::Element* element, DemoWindow* demo_window) :
 	value(value), element(element), demo_window(demo_window)

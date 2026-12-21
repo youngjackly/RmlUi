@@ -1,4 +1,6 @@
-#include "PropertyParserRatio.h"
+module rml.core;
+
+import :propertyParserRatio;
 
 namespace Rml {
 

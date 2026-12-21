@@ -1,7 +1,7 @@
-#include "../../../Source/Core/DataExpression.cpp"
-#include <RmlUi/Core/DataModelHandle.h>
 #include <doctest.h>
 #include <nanobench.h>
+
+import test_common;
 
 using namespace Rml;
 using namespace ankerl;

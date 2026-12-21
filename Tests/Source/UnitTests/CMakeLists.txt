@@ -7,8 +7,8 @@ add_executable(${TARGET_NAME}
 	Core.cpp
 	CustomProperties.cpp
 	DataBinding.cpp
-	DataExpression.cpp
-	DataModel.cpp
+#	DataExpression.cpp
+#	DataModel.cpp
 	Debugger.cpp
 	Decorator.cpp
 	Element.cpp

@@ -1,16 +1,17 @@
-#include "LayoutPools.h"
-#include "../../../Include/RmlUi/Core/Element.h"
-#include "../ControlledLifetimeResource.h"
-#include "../Pool.h"
-#include "BlockContainer.h"
-#include "FloatedBoxSpace.h"
-#include "FormattingContext.h"
-#include "InlineBox.h"
-#include "InlineContainer.h"
-#include "LineBox.h"
-#include "ReplacedFormattingContext.h"
-#include <algorithm>
-#include <cstddef>
+module;
+#include "../../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :inlineContainer;
+import :blockContainer;
+import :inlineLevelBox;
+import :controlledLifetimeResource;
+import :floatedBoxSpace;
+import :ReplacedFormattingContex;
+import :lineBox;
+import :inlineBox;
+import :layoutPools;
+import :pool;
 
 namespace Rml {
 

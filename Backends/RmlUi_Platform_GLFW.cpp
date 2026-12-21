@@ -1,11 +1,12 @@
-#include "RmlUi_Platform_GLFW.h"
-#include <RmlUi/Core/Context.h>
-#include <RmlUi/Core/Input.h>
-#include <RmlUi/Core/Math.h>
-#include <RmlUi/Core/StringUtilities.h>
+module;
 #include <GLFW/glfw3.h>
+#include <RmlUi/Core/Header.h>
 
 #define GLFW_HAS_EXTRA_CURSORS (GLFW_VERSION_MAJOR >= 3 && GLFW_VERSION_MINOR >= 4)
+
+module backend;
+
+import :systemInterface;
 
 SystemInterface_GLFW::SystemInterface_GLFW(GLFWwindow* window) : window(window)
 {

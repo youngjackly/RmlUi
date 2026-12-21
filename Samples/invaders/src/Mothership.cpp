@@ -1,8 +1,6 @@
-#include "Mothership.h"
-#include "Game.h"
-#include "Shell.h"
-#include "Sprite.h"
-#include <RmlUi/Core/Math.h>
+module invaders;
+
+import :mothership;
 
 const int SPRITE_WIDTH = 64;
 

@@ -1,4 +1,8 @@
-#include "ElementDebugDocument.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.debugger;
+
+import :elementDebugDocument;
 
 namespace Rml {
 namespace Debugger {

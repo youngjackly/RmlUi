@@ -1,23 +1,7 @@
-#include "SandboxWindow.h"
-#include "SandboxStorage.h"
-#include "SandboxSystemInterface.h"
-#include "XmlNodeHandlerSandboxMeta.h"
-#include <RmlUi/Core/Context.h>
-#include <RmlUi/Core/Core.h>
-#include <RmlUi/Core/ElementDocument.h>
-#include <RmlUi/Core/ElementUtilities.h>
-#include <RmlUi/Core/Elements/ElementFormControl.h>
-#include <RmlUi/Core/Elements/ElementFormControlInput.h>
-#include <RmlUi/Core/Factory.h>
-#include <RmlUi/Core/FileInterface.h>
-#include <RmlUi/Core/StreamMemory.h>
-#include <RmlUi/Core/StringUtilities.h>
-#include <RmlUi/Core/StyleSheetContainer.h>
-#include <RmlUi_Backend.h>
-#include <algorithm>
-#include <cstdio>
-#include <cstdlib>
-#include <optional>
+module sandbox;
+
+import backend;
+import :xmlNodeHandlerSandboxMeta;
 
 static const Rml::String g_placeholder_key = ".placeholder";
 static const Rml::String g_options_path = "sandbox_options.ini";

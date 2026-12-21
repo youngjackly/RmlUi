@@ -1,7 +1,6 @@
-#include "../../../Include/RmlUi/Core/Elements/ElementForm.h"
-#include "../../../Include/RmlUi/Core/Dictionary.h"
-#include "../../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../../Include/RmlUi/Core/Elements/ElementFormControl.h"
+module;
+#include "../../../Include/RmlUi/Core/Header.h"
+module rml.core;
 
 namespace Rml {
 

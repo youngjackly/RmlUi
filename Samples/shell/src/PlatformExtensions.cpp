@@ -1,5 +1,4 @@
-#include "../include/PlatformExtensions.h"
-#include <RmlUi/Core/Log.h>
+module;
 #include <RmlUi/Core/Platform.h>
 
 #if defined RMLUI_PLATFORM_WIN32
@@ -24,6 +23,8 @@
 	#include <unistd.h>
 
 #endif
+
+module rml.shell;
 
 Rml::String PlatformExtensions::FindSamplesRoot()
 {

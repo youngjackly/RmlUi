@@ -1,8 +1,9 @@
-#include "ComputeProperty.h"
-#include "../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../Include/RmlUi/Core/Property.h"
-#include "../../Include/RmlUi/Core/StringUtilities.h"
-#include "ControlledLifetimeResource.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+#include <float.h>
+module rml.core;
+
+import :controlledLifetimeResource;
 
 namespace Rml {
 

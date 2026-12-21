@@ -1,8 +1,7 @@
-#include "FileBrowser.h"
-#include <RmlUi/Core/Context.h>
-#include <RmlUi/Core/DataModelHandle.h>
-#include <PlatformExtensions.h>
-#include <Shell.h>
+module demo.tree_view;
+
+import std.compat;
+import rml.shell;
 
 namespace FileBrowser {
 

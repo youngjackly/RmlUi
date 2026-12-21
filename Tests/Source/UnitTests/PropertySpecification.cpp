@@ -1,13 +1,10 @@
-#include "../Common/TestsInterface.h"
-#include <RmlUi/Core/Core.h>
-#include <RmlUi/Core/Element.h>
-#include <RmlUi/Core/Factory.h>
-#include <RmlUi/Core/PropertyDefinition.h>
-#include <RmlUi/Core/PropertyDictionary.h>
-#include <RmlUi/Core/PropertySpecification.h>
-#include <RmlUi/Core/StyleSheetSpecification.h>
+module;
 #include <doctest.h>
-#include <limits.h>
+
+module rml.core;
+
+import test_common;
+import std;
 
 namespace Rml {
 class TestPropertySpecification {

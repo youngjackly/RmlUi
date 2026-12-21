@@ -1,8 +1,6 @@
-#include "DecoratorTiledHorizontal.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/Geometry.h"
-#include "../../Include/RmlUi/Core/RenderManager.h"
-#include "../../Include/RmlUi/Core/Texture.h"
+module rml.core;
+
+import :decoratorTiledHorizontal;
 
 namespace Rml {
 

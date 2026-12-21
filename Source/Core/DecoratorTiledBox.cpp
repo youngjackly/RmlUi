@@ -1,7 +1,8 @@
-#include "DecoratorTiledBox.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/Geometry.h"
-#include "../../Include/RmlUi/Core/RenderManager.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :decoratorTiledBox;
 
 namespace Rml {
 

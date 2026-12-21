@@ -1,6 +1,7 @@
-#include "FontEffectGlow.h"
-#include "../../Include/RmlUi/Core/PropertyDefinition.h"
-#include "Memory.h"
+module rml.core;
+
+import :memory;
+import :fontEffectGlow;
 
 namespace Rml {
 

@@ -1,13 +1,10 @@
-#include "DecoratorGradient.h"
-#include "../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../Include/RmlUi/Core/Element.h"
-#include "../../Include/RmlUi/Core/ElementUtilities.h"
-#include "../../Include/RmlUi/Core/Geometry.h"
-#include "../../Include/RmlUi/Core/Math.h"
-#include "../../Include/RmlUi/Core/MeshUtilities.h"
-#include "../../Include/RmlUi/Core/PropertyDefinition.h"
-#include "ComputeProperty.h"
-#include "DecoratorShader.h"
+module;
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :decoratorShader;
+import :decoratorGradient;
+import :computeProperty;
 
 namespace Rml {
 

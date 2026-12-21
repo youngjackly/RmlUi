@@ -1,11 +1,12 @@
-#include "BoxShadowCache.h"
-#include "../../Include/RmlUi/Core/ComputedValues.h"
-#include "../../Include/RmlUi/Core/MeshUtilities.h"
+module;
 #include "../../Include/RmlUi/Core/Profiling.h"
-#include "../../Include/RmlUi/Core/RenderManager.h"
-#include "../Core/ControlledLifetimeResource.h"
-#include "BoxShadowHash.h"
-#include "GeometryBoxShadow.h"
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :boxShadowCache;
+import :controlledLifetimeResource;
+import :geometryBoxShadow;
+import :boxShadowHash;
 
 namespace Rml {
 

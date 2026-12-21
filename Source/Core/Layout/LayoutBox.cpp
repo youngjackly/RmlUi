@@ -1,5 +1,7 @@
-#include "LayoutBox.h"
-#include "LayoutPools.h"
+module rml.core;
+
+import :layoutBox;
+import :layoutPools;
 
 namespace Rml {
 

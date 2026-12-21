@@ -1,6 +1,7 @@
-#include "FontEffectBlur.h"
-#include "../../Include/RmlUi/Core/PropertyDefinition.h"
-#include "Memory.h"
+module rml.core;
+
+import :fontEffectBlur;
+import :memory;
 
 namespace Rml {
 

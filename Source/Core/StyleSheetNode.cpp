@@ -1,11 +1,9 @@
-#include "StyleSheetNode.h"
-#include "../../Include/RmlUi/Core/Element.h"
+module;
 #include "../../Include/RmlUi/Core/Profiling.h"
-#include "../../Include/RmlUi/Core/StyleSheet.h"
-#include "StyleSheetFactory.h"
-#include "StyleSheetSelector.h"
-#include <algorithm>
-#include <tuple>
+#include "../../Include/RmlUi/Core/Header.h"
+module rml.core;
+
+import :styleSheetNode;
 
 namespace Rml {
 
@@ -147,121 +145,6 @@ void StyleSheetNode::ImportProperties(const PropertyDictionary& _properties, int
 const PropertyDictionary& StyleSheetNode::GetProperties() const
 {
 	return properties;
-}
-
-bool StyleSheetNode::Match(const Element* element, const Element* scope) const
-{
-	if (!selector.tag.empty() && selector.tag != element->GetTagName())
-		return false;
-
-	if (!selector.id.empty() && selector.id != element->GetId())
-		return false;
-
-	for (auto& name : selector.class_names)
-	{
-		if (!element->IsClassSet(name))
-			return false;
-	}
-
-	for (auto& name : selector.pseudo_class_names)
-	{
-		if (!element->IsPseudoClassSet(name))
-			return false;
-	}
-
-	if (!selector.attributes.empty() && !MatchAttributes(element))
-		return false;
-
-	if (!selector.structural_selectors.empty() && !MatchStructuralSelector(element, scope))
-		return false;
-
-	return true;
-}
-
-bool StyleSheetNode::MatchStructuralSelector(const Element* element, const Element* scope) const
-{
-	for (auto& node_selector : selector.structural_selectors)
-	{
-		if (!IsSelectorApplicable(element, node_selector, scope))
-			return false;
-	}
-
-	return true;
-}
-
-bool StyleSheetNode::MatchAttributes(const Element* element) const
-{
-	for (const AttributeSelector& attribute : selector.attributes)
-	{
-		const Variant* variant = element->GetAttribute(attribute.name);
-		if (!variant)
-			return false;
-		if (attribute.type == AttributeSelectorType::Always)
-			continue;
-
-		String buffer;
-		const String* element_value_ptr = &buffer;
-		if (variant->GetType() == Variant::STRING)
-			element_value_ptr = &variant->GetReference<String>();
-		else
-			variant->GetInto(buffer);
-
-		const String& element_value = *element_value_ptr;
-		const String& css_value = attribute.value;
-
-		auto BeginsWith = [](const String& target, const String& prefix) {
-			return prefix.size() <= target.size() && std::equal(prefix.begin(), prefix.end(), target.begin());
-		};
-		auto EndsWith = [](const String& target, const String& suffix) {
-			return suffix.size() <= target.size() && std::equal(suffix.rbegin(), suffix.rend(), target.rbegin());
-		};
-
-		switch (attribute.type)
-		{
-		case AttributeSelectorType::Always: break;
-		case AttributeSelectorType::Equal:
-			if (element_value != css_value)
-				return false;
-			break;
-		case AttributeSelectorType::InList:
-		{
-			bool found = false;
-			for (size_t index = element_value.find(css_value); index != String::npos; index = element_value.find(css_value, index + 1))
-			{
-				const size_t index_right = index + css_value.size();
-				const bool whitespace_left = (index == 0 || element_value[index - 1] == ' ');
-				const bool whitespace_right = (index_right == element_value.size() || element_value[index_right] == ' ');
-
-				if (whitespace_left && whitespace_right)
-				{
-					found = true;
-					break;
-				}
-			}
-			if (!found)
-				return false;
-		}
-		break;
-		case AttributeSelectorType::BeginsWithThenHyphen:
-			// Begins with 'css_value' followed by a hyphen, or matches exactly.
-			if (!BeginsWith(element_value, css_value) || (element_value.size() != css_value.size() && element_value[css_value.size()] != '-'))
-				return false;
-			break;
-		case AttributeSelectorType::BeginsWith:
-			if (!BeginsWith(element_value, css_value))
-				return false;
-			break;
-		case AttributeSelectorType::EndsWith:
-			if (!EndsWith(element_value, css_value))
-				return false;
-			break;
-		case AttributeSelectorType::Contains:
-			if (element_value.find(css_value) == String::npos)
-				return false;
-			break;
-		}
-	}
-	return true;
 }
 
 bool StyleSheetNode::TraverseMatch(const Element* element, const Element* scope) const
