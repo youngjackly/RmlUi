@@ -6,6 +6,8 @@ module;
 #include <GLFW/glfw3.h>
 module backend;
 
+import :waylandTextinputHandler;
+
 static void SetupCallbacks(GLFWwindow* window);
 
 static void LogErrorFromGLFW(int error, const char* description)
@@ -45,6 +47,8 @@ bool Backend::Initialize(const char* window_name, int width, int height, bool al
 		glfwTerminate();
 		return false;
 	}
+
+	setupWaylandTextInput();
 
 	glfwWindowHint(GLFW_CLIENT_API, GLFW_NO_API);
 	glfwWindowHint(GLFW_RESIZABLE, allow_resize ? GLFW_TRUE : GLFW_FALSE);

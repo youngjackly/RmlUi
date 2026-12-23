@@ -22,7 +22,7 @@ namespace Rml {
     @see Rml::TextInputHandler
     @see Rml::SetTextInputHandler()
  */
-class RMLUICORE_API TextInputContext {
+export class RMLUICORE_API TextInputContext {
 public:
 	virtual ~TextInputContext() {}
 

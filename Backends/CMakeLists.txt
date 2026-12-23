@@ -268,13 +268,17 @@ target_sources(rmlui_backend_GLFW_VK PRIVATE
 	"${CMAKE_CURRENT_LIST_DIR}/RmlUi_Backend_GLFW_VK.cpp"
 	"${CMAKE_CURRENT_LIST_DIR}/RmlUi_Include_Vulkan.h"
 	"${CMAKE_CURRENT_LIST_DIR}/RmlUi_Vulkan/ShadersCompiledSPV.h"
+	"${CMAKE_CURRENT_LIST_DIR}/wayland_input_protocol/text-input-v3-protocol.c"
+	"${CMAKE_CURRENT_LIST_DIR}/wayland_input_protocol/text-input-v3-protocol.h"
+	"${CMAKE_CURRENT_LIST_DIR}/wayland_input_protocol/WaylandTextinpuHandler.cpp"
 )
 target_sources(rmlui_backend_GLFW_VK PUBLIC FILE_SET backend TYPE CXX_MODULES FILES
 	${rmlui_backend_common_module_file}
 	"${CMAKE_CURRENT_LIST_DIR}/RmlUi_Platform_GLFW.ixx"
 	"${CMAKE_CURRENT_LIST_DIR}/RmlUi_Renderer_VK.ixx"
+	"${CMAKE_CURRENT_LIST_DIR}/wayland_input_protocol/WaylandTextinpuHandler.ixx"
 )
-target_link_libraries(rmlui_backend_GLFW_VK PUBLIC glfw rmlui_core)
+target_link_libraries(rmlui_backend_GLFW_VK PUBLIC glfw rmlui_core wayland-client)
 if(UNIX)
 	# The Vulkan renderer implementation uses dlopen/dlclose
 	# This is required in some UNIX and UNIX-like operating systems to load shared object files at runtime
